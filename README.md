@@ -1,4 +1,4 @@
-# Dainers Club · Daily Newsletters
+# Dainer’s Club · Daily Newsletters
 
 **사이트:** https://yalli2.github.io/dainers_club/ — 날짜별 영어·스페인어 뉴스레터, 릴스, 카드뉴스, PDF를 한곳에서 봅니다.
 
