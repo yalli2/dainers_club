@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-23",
+ "date_ko": "2026년 11월 23일 (월)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Monday, November 23, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "CLIMATE · COP31",
+    "head": "UN climate summit in Antalya ends with no deal",
+    "ko": "안탈리아 유엔 기후총회, 합의 없이 폐막",
+    "src": "UN News, CNN, CBS News"
+   },
+   {
+    "tag": "USA · IRAN",
+    "head": "Trump warns of new Iran strikes as Hormuz tension grows",
+    "ko": "트럼프, 이란 재공격 경고… 호르무즈 긴장 고조",
+    "src": "Iran International, CNN, CNBC"
+   },
+   {
+    "tag": "MEXICO · SECURITY",
+    "head": "Mexico captures cartel boss “Chapo Isidro”",
+    "ko": "멕시코, 마약 카르텔 두목 '차포 이시드로' 체포",
+    "src": "U.S. Justice Department, Newsweek, El Financiero"
+   },
+   {
+    "tag": "PERU · EARTHQUAKE",
+    "head": "Strong 6.7 quake in central Peru shakes Lima",
+    "ko": "페루 중부 규모 6.7 강진, 리마까지 흔들려",
+    "src": "IGP via RPP, Telemundo"
+   },
+   {
+    "tag": "TECH · UN",
+    "head": "Geneva talks on “killer robots” end with a modest step",
+    "ko": "제네바 '킬러 로봇' 회의, 작은 진전으로 마무리",
+    "src": "UN Geneva, OPB, Newsweek"
+   }
+  ],
+  "vocab": [
+   "consensus",
+   "blockade",
+   "fugitive",
+   "magnitude",
+   "binding"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "lunes, 23 de noviembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "MÉXICO · SEGURIDAD",
+    "head": "Capturan al “Chapo Isidro” en Sinaloa",
+    "ko": "시날로아에서 '차포 이시드로' 체포",
+    "src": "El Financiero, Newsweek, Departamento de Justicia de EE. UU."
+   },
+   {
+    "tag": "PERÚ · SISMO",
+    "head": "Sismo de magnitud 6,7 en Junín se siente en Lima",
+    "ko": "페루 후닌 규모 6.7 지진, 리마에서도 느껴져",
+    "src": "IGP vía RPP, Infobae, Telemundo"
+   },
+   {
+    "tag": "REGIÓN · ECONOMÍA",
+    "head": "América Latina crecerá poco en 2027, según Oxford Economics",
+    "ko": "옥스퍼드 이코노믹스 \"중남미, 2027년 저성장\"",
+    "src": "UPI, The Rio Times"
+   },
+   {
+    "tag": "IGLESIA · VIAJE",
+    "head": "El papa León XIV cierra su gira por Uruguay, Argentina y Perú",
+    "ko": "교황 레오 14세, 우루과이·아르헨티나·페루 순방 마무리",
+    "src": "Vatican News, Buenos Aires Times"
+   },
+   {
+    "tag": "CLIMA · COP31",
+    "head": "La COP31 termina sin acuerdo y Panamá critica el resultado",
+    "ko": "COP31 합의 없이 종료… 파나마 \"최소한만 협상해선 안 돼\"",
+    "src": "Noticias ONU, CNN"
+   }
+  ],
+  "vocab": [
+   "detener",
+   "el sismo",
+   "el crecimiento",
+   "la gira",
+   "la cumbre"
+  ]
+ }
+}

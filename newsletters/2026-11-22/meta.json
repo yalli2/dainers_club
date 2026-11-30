@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-22",
+ "date_ko": "2026년 11월 22일 (일)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Sunday, November 22, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "CLIMATE · COP31",
+    "head": "COP31 climate summit ends without a deal",
+    "ko": "COP31 기후 정상회의, 합의 없이 폐막",
+    "src": "Phys.org (AFP), Euronews, Al Jazeera"
+   },
+   {
+    "tag": "IRAN · SECURITY",
+    "head": "Tanker attacks and a “dirty bomb” warning raise Gulf tensions",
+    "ko": "유조선 공격과 '더티밤' 경고로 걸프 긴장 고조",
+    "src": "The National, wire reports"
+   },
+   {
+    "tag": "MEXICO · CRIME",
+    "head": "Mexico arrests ‘El Chapo Isidro’; violence erupts in Sinaloa",
+    "ko": "멕시코, '엘 차포 이시드로' 체포… 시날로아에서 폭력 사태",
+    "src": "AP, CBS News, RTÉ"
+   },
+   {
+    "tag": "TECH · SECURITY",
+    "head": "‘Killer robot’ talks in Geneva fall short of binding rules",
+    "ko": "제네바 '킬러 로봇' 회담, 구속력 있는 규칙엔 못 미쳐",
+    "src": "NPR, Reuters"
+   },
+   {
+    "tag": "MARKETS · AI",
+    "head": "AI stock sell-off shakes Wall Street",
+    "ko": "AI 주식 급락, 월가를 흔들다",
+    "src": "AP, Morningstar"
+   }
+  ],
+  "vocab": [
+   "consensus",
+   "to leak",
+   "fugitive",
+   "binding",
+   "sell-off"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "domingo, 22 de noviembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "MÉXICO · SEGURIDAD",
+    "head": "Capturan a ‘El Chapo Isidro’ y estalla la violencia en Sinaloa",
+    "ko": "'엘 차포 이시드로' 체포, 시날로아에서 폭력 사태 발생",
+    "src": "AP, CBS News, RTÉ"
+   },
+   {
+    "tag": "OEA · POLÍTICA",
+    "head": "La OEA convoca el TIAR contra el crimen organizado",
+    "ko": "미주기구(OEA), 조직범죄 대응 위해 TIAR 소집",
+    "src": "El Observador, la diaria, La Nación"
+   },
+   {
+    "tag": "PERÚ · SISMO",
+    "head": "Sismo de magnitud 6,7 en Junín se siente en Lima",
+    "ko": "후닌에서 규모 6.7 지진, 리마에서도 감지",
+    "src": "El Comercio, Infobae, AP"
+   },
+   {
+    "tag": "COLOMBIA · ECONOMÍA",
+    "head": "La economía colombiana creció solo 0,5% en el tercer trimestre",
+    "ko": "콜롬비아 경제, 3분기 0.5% 성장에 그쳐",
+    "src": "El País (Cali), Portafolio, Valora Analitik"
+   },
+   {
+    "tag": "FÚTBOL · CONMEBOL",
+    "head": "Boca Juniors, campeón de la Copa Sudamericana",
+    "ko": "보카 주니어스, 코파 수다메리카나 우승",
+    "src": "beIN Sports, RPP, Yahoo Noticias"
+   }
+  ],
+  "vocab": [
+   "detener",
+   "la abstención",
+   "el sismo",
+   "el trimestre",
+   "vencer"
+  ]
+ }
+}

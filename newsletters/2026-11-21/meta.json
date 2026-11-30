@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-21",
+ "date_ko": "2026년 11월 21일 (토)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Saturday, November 21, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "CHINA · DIPLOMACY",
+    "head": "Trump, Xi and Putin hold first-ever three-way summit",
+    "ko": "트럼프·시진핑·푸틴, 사상 첫 3자 정상회담",
+    "src": "Al Jazeera, SCMP, Euronews"
+   },
+   {
+    "tag": "WORLD · JUSTICE",
+    "head": "World Court rules Myanmar committed genocide against the Rohingya",
+    "ko": "국제사법재판소, 미얀마의 로힝야 집단학살 인정",
+    "src": "HRW, RFA, Al Jazeera, OPB"
+   },
+   {
+    "tag": "UKRAINE · WAR",
+    "head": "Russian missiles hit Kyiv's bridges over the Dnipro",
+    "ko": "러시아 미사일, 키이우 드니프로강 다리 타격",
+    "src": "Kyiv Independent, Meduza, Reuters via The Star"
+   },
+   {
+    "tag": "EUROPE · SECURITY",
+    "head": "Estonia to close its border crossings with Russia",
+    "ko": "에스토니아, 러시아와의 국경 검문소 폐쇄",
+    "src": "Al Jazeera, Meduza, Interfax"
+   },
+   {
+    "tag": "CLIMATE · COP31",
+    "head": "COP31 climate talks in Turkey run into overtime",
+    "ko": "튀르키예 COP31 기후 협상, 연장전 돌입",
+    "src": "Hürriyet Daily News, Climate Action, UNEP"
+   }
+  ],
+  "vocab": [
+   "summit",
+   "ruling",
+   "to disrupt",
+   "indefinite",
+   "draft"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "sábado, 21 de noviembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "VENEZUELA · DEFENSA",
+    "head": "Hegseth visita Caracas y anuncia cooperación militar",
+    "ko": "헤그세스 미 국방장관, 카라카스 방문해 군사 협력 발표",
+    "src": "Euronews, Emol, ITV, The Defense Post"
+   },
+   {
+    "tag": "GUATEMALA · SEGURIDAD",
+    "head": "El Congreso ratifica el estado de sitio en Zacapa e Izabal",
+    "ko": "과테말라 의회, 사카파·이사발 계엄(estado de sitio) 비준",
+    "src": "Emisoras Unidas, AGN, El Mundo"
+   },
+   {
+    "tag": "PERÚ · SOCIEDAD",
+    "head": "El papa León XIV vuelve a su “patria adoptiva”",
+    "ko": "교황 레오 14세, ‘제2의 고향’ 페루 방문",
+    "src": "El Peruano, Primicias, crhoy, EWTN"
+   },
+   {
+    "tag": "ECUADOR · ELECCIONES",
+    "head": "Ecuador se prepara para las elecciones seccionales del 29 de noviembre",
+    "ko": "에콰도르, 11월 29일 지방선거 준비",
+    "src": "Primicias, El Comercio, Vistazo, Extra"
+   },
+   {
+    "tag": "EL SALVADOR · HAITÍ",
+    "head": "Tropas salvadoreñas pasan a la ofensiva contra pandillas en Haití",
+    "ko": "엘살바도르 군, 아이티 갱단 소탕 공세로 전환",
+    "src": "El Nuevo Día, El Mundo (SV), AP vía Telemundo, Primicias"
+   }
+  ],
+  "vocab": [
+   "reanudar",
+   "ratificar",
+   "el estado de sitio",
+   "los comicios",
+   "la pandilla"
+  ]
+ }
+}

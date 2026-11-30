@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-29",
+ "date_ko": "2026년 11월 29일 (일)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Sunday, November 29, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "GAZA · HUMANITARIAN",
+    "head": "Israeli strike kills two MSF staff outside a Gaza City clinic",
+    "ko": "이스라엘 공습, 가자시티 진료소 밖 국경없는의사회 직원 2명 사망",
+    "src": "CNN, CBS News, RTÉ"
+   },
+   {
+    "tag": "TAIWAN · ELECTIONS",
+    "head": "KMT keeps Taipei as the DPP gains in local elections",
+    "ko": "대만 지방선거: 국민당 타이베이 수성, 민진당 세력 확대",
+    "src": "Focus Taiwan, Al Jazeera, Taipei Times"
+   },
+   {
+    "tag": "AFGHANISTAN · TRAGEDY",
+    "head": "Blast beside a school in Kunar kills at least 10 students",
+    "ko": "아프간 쿠나르주 학교 옆 폭발로 학생 최소 10명 사망",
+    "src": "Al Jazeera, Reuters, AP"
+   },
+   {
+    "tag": "FALKLANDS · LAW",
+    "head": "UN sea tribunal rejects Argentina's bid to halt Falklands oil",
+    "ko": "유엔 해양법재판소, 포클랜드 석유 개발 중단 요청 기각",
+    "src": "Buenos Aires Times, bne IntelliNews"
+   },
+   {
+    "tag": "UKRAINE · DIPLOMACY",
+    "head": "Ukraine peace talks are stuck on territory",
+    "ko": "우크라이나 평화 협상, 영토 문제로 교착",
+    "src": "The Hill, Politico, AP"
+   }
+  ],
+  "vocab": [
+   "to concede",
+   "sovereignty",
+   "ceasefire",
+   "to condemn",
+   "death toll"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "domingo, 29 de noviembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "PARAGUAY · JUSTICIA",
+    "head": "Prisión preventiva para el exministro Fernández Valdovinos",
+    "ko": "파라과이: 페르난데스 발도비노스 전 장관 예방 구금",
+    "src": "EFE, Infobae, Perfil"
+   },
+   {
+    "tag": "ARGENTINA · POLÍTICA",
+    "head": "El Senado aprueba suspender las PASO de 2027",
+    "ko": "아르헨티나 상원, 2027년 예비선거(PASO) 중단 승인",
+    "src": "Parlamentario, Forbes Argentina"
+   },
+   {
+    "tag": "GUATEMALA · ECONOMÍA",
+    "head": "Arévalo anuncia que vetará el Presupuesto 2027",
+    "ko": "과테말라: 아레발로 대통령, 2027년 예산안 거부권 행사 예고",
+    "src": "Prensa Libre, Infobae, Swissinfo"
+   },
+   {
+    "tag": "PERÚ · SUCESOS",
+    "head": "Ocho militares mueren al caer un helicóptero en el VRAEM",
+    "ko": "페루 VRAEM에서 군 헬기 추락, 장병 8명 사망",
+    "src": "RPP, La República, Infobae"
+   },
+   {
+    "tag": "HAITÍ · SOCIEDAD",
+    "head": "Hambre récord: 6,35 millones de haitianos en riesgo",
+    "ko": "아이티 사상 최악의 기아: 635만 명 위기",
+    "src": "PMA, CIF, AP, Africanews"
+   }
+  ],
+  "vocab": [
+   "vetar",
+   "entregarse",
+   "el recorte",
+   "el sobreviviente",
+   "la pandilla"
+  ]
+ }
+}

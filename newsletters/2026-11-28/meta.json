@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-28",
+ "date_ko": "2026년 11월 28일 (토)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Saturday, November 28, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "MIDDLE EAST · IRAN",
+    "head": "Drone strike in Kuwait kills two Italians; Iran denies role",
+    "ko": "쿠웨이트 드론 공격으로 이탈리아인 2명 사망, 이란은 개입 부인",
+    "src": "CNN, Euronews, ABC News (AU), CNBC"
+   },
+   {
+    "tag": "EUROPE · UKRAINE",
+    "head": "EU summit ends without a deal on a €45bn Ukraine loan",
+    "ko": "EU 정상회의, 우크라이나 450억 유로 대출 합의 실패",
+    "src": "bne IntelliNews, Euromaidan Press"
+   },
+   {
+    "tag": "AFRICA · HEALTH",
+    "head": "Congo's Ebola cases pass 12,000",
+    "ko": "콩고민주공화국 에볼라 확진자 1만 2천 명 넘어",
+    "src": "Euronews, NPR, UPI, U.S. News"
+   },
+   {
+    "tag": "EUROPE · SECURITY",
+    "head": "Estonia to shut its road crossings with Russia on Dec 1",
+    "ko": "에스토니아, 12월 1일 러시아와의 도로 국경 폐쇄",
+    "src": "Al Jazeera, Meduza, United24"
+   },
+   {
+    "tag": "BRAZIL · ECONOMY",
+    "head": "Lula picks banker Trabuco as finance minister; stocks soar",
+    "ko": "룰라, 은행가 트라부코를 재무장관에 지명…주가 급등",
+    "src": "Infobae, swissinfo, Yahoo Noticias"
+   }
+  ],
+  "vocab": [
+   "to deny",
+   "summit",
+   "outbreak",
+   "foiled",
+   "to soar"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "sábado, 28 de noviembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "BRASIL · ECONOMÍA",
+    "head": "Lula nombra al banquero Trabuco ministro de Hacienda",
+    "ko": "룰라, 은행가 트라부쿠를 재무장관에 지명",
+    "src": "Infobae, swissinfo, Yahoo Noticias"
+   },
+   {
+    "tag": "ARGENTINA · POLÍTICA",
+    "head": "El Senado aprueba suspender las PASO de 2027",
+    "ko": "아르헨티나 상원, 2027년 예비선거(PASO) 중단 가결",
+    "src": "swissinfo, América Económica, CFIN"
+   },
+   {
+    "tag": "CHILE · MINERÍA",
+    "head": "Codelco castiga sus activos en US$ 4.820 millones",
+    "ko": "칠레 코델코, 자산 48억 2천만 달러 손상 처리",
+    "src": "BioBioChile, El Mostrador, DF"
+   },
+   {
+    "tag": "PERÚ · SUCESOS",
+    "head": "Cae helicóptero militar en el VRAEM: ocho muertos",
+    "ko": "페루 VRAEM에서 군 헬기 추락, 8명 사망",
+    "src": "Infobae Perú, Diario Correo, La República"
+   },
+   {
+    "tag": "COSTA RICA · EDUCACIÓN",
+    "head": "Un juzgado declara ilegal la huelga de docentes",
+    "ko": "코스타리카 법원, 교사 파업 불법 판결",
+    "src": "Infobae Costa Rica, UCR"
+   }
+  ],
+  "vocab": [
+   "nombrar",
+   "la media sanción",
+   "las pérdidas",
+   "estrellarse",
+   "la huelga"
+  ]
+ }
+}

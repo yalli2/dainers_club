@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-19",
+ "date_ko": "2026년 11월 19일 (목)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Thursday, November 19, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "CHINA · APEC SUMMIT",
+    "head": "Xi hosts Trump in Shenzhen as APEC leaders meet",
+    "ko": "시진핑, APEC 정상회의 열린 선전에서 트럼프 맞이",
+    "src": "Al Jazeera, AP, SCMP"
+   },
+   {
+    "tag": "MIDDLE EAST · GULF",
+    "head": "U.S. and Iran trade strikes, testing a fragile ceasefire",
+    "ko": "미국·이란 공습 주고받아… 위태로운 휴전 시험대",
+    "src": "AP/NPR, Anadolu, Morning Star"
+   },
+   {
+    "tag": "UKRAINE · RUSSIA",
+    "head": "Ukraine hits the Crimean Bridge in a record drone attack",
+    "ko": "우크라이나, 사상 최대 드론 공격으로 크림대교 타격",
+    "src": "AP/NPR, Al Jazeera, Global News"
+   },
+   {
+    "tag": "MIDDLE EAST · SANCTIONS",
+    "head": "UK and Australia sanction West Bank settlement actors",
+    "ko": "영국·호주, 요르단강 서안 정착촌 관련자 제재",
+    "src": "Anadolu, Morning Star, Havana Times"
+   },
+   {
+    "tag": "WORLD · PROTESTS",
+    "head": "Workers and students take to the streets",
+    "ko": "거리로 나선 노동자와 학생들",
+    "src": "Morning Star, Euronews, Havana Times"
+   }
+  ],
+  "vocab": [
+   "summit",
+   "ceasefire",
+   "to retaliate",
+   "breakthrough",
+   "wage"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "jueves, 19 de noviembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "MÉXICO · DIPLOMACIA",
+    "head": "Sheinbaum en la APEC: Xi, Carney y un breve saludo a Trump",
+    "ko": "APEC의 셰인바움: 시진핑·카니 회담, 트럼프와는 짧은 인사",
+    "src": "Expansión, Publimetro, UnoTV"
+   },
+   {
+    "tag": "CHILE · SOCIEDAD",
+    "head": "La CUT y la Confech marchan contra el Presupuesto 2027 de Kast",
+    "ko": "칠레 CUT·Confech, 카스트 정부 2027년 예산안 반대 행진",
+    "src": "El Desconcierto, Latin Times, Pauta, Prensa Latina"
+   },
+   {
+    "tag": "VENEZUELA · POLÍTICA",
+    "head": "Cierra el plazo para aspirar al nuevo Tribunal Supremo",
+    "ko": "베네수엘라, 새 대법원 판사 지원 마감",
+    "src": "El Diario, Finanzas Digital, La Patilla"
+   },
+   {
+    "tag": "HAITÍ · SEGURIDAD",
+    "head": "Haití y El Salvador firman un acuerdo de cooperación",
+    "ko": "아이티·엘살바도르, 안보 협력 협정 체결",
+    "src": "EFE, El Mundo, The Star"
+   },
+   {
+    "tag": "GUATEMALA · SALUD",
+    "head": "El brote de sarampión deja 53 muertos en Guatemala",
+    "ko": "과테말라 홍역 유행, 사망자 53명",
+    "src": "EFE, OPS"
+   }
+  ],
+  "vocab": [
+   "la cumbre",
+   "el recorte",
+   "el plazo",
+   "la pandilla",
+   "el brote"
+  ]
+ }
+}

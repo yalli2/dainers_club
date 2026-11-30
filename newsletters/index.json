@@ -1,6 +1,1447 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-29.pdf",
+     "reels_en_2026-11-29.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-29.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-29.pdf",
+     "reels_es_2026-11-29.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-29.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-29",
+    "date_ko": "2026년 11월 29일 (일)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Sunday, November 29, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "GAZA · HUMANITARIAN",
+       "head": "Israeli strike kills two MSF staff outside a Gaza City clinic",
+       "ko": "이스라엘 공습, 가자시티 진료소 밖 국경없는의사회 직원 2명 사망",
+       "src": "CNN, CBS News, RTÉ"
+      },
+      {
+       "tag": "TAIWAN · ELECTIONS",
+       "head": "KMT keeps Taipei as the DPP gains in local elections",
+       "ko": "대만 지방선거: 국민당 타이베이 수성, 민진당 세력 확대",
+       "src": "Focus Taiwan, Al Jazeera, Taipei Times"
+      },
+      {
+       "tag": "AFGHANISTAN · TRAGEDY",
+       "head": "Blast beside a school in Kunar kills at least 10 students",
+       "ko": "아프간 쿠나르주 학교 옆 폭발로 학생 최소 10명 사망",
+       "src": "Al Jazeera, Reuters, AP"
+      },
+      {
+       "tag": "FALKLANDS · LAW",
+       "head": "UN sea tribunal rejects Argentina's bid to halt Falklands oil",
+       "ko": "유엔 해양법재판소, 포클랜드 석유 개발 중단 요청 기각",
+       "src": "Buenos Aires Times, bne IntelliNews"
+      },
+      {
+       "tag": "UKRAINE · DIPLOMACY",
+       "head": "Ukraine peace talks are stuck on territory",
+       "ko": "우크라이나 평화 협상, 영토 문제로 교착",
+       "src": "The Hill, Politico, AP"
+      }
+     ],
+     "vocab": [
+      "to concede",
+      "sovereignty",
+      "ceasefire",
+      "to condemn",
+      "death toll"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "domingo, 29 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "PARAGUAY · JUSTICIA",
+       "head": "Prisión preventiva para el exministro Fernández Valdovinos",
+       "ko": "파라과이: 페르난데스 발도비노스 전 장관 예방 구금",
+       "src": "EFE, Infobae, Perfil"
+      },
+      {
+       "tag": "ARGENTINA · POLÍTICA",
+       "head": "El Senado aprueba suspender las PASO de 2027",
+       "ko": "아르헨티나 상원, 2027년 예비선거(PASO) 중단 승인",
+       "src": "Parlamentario, Forbes Argentina"
+      },
+      {
+       "tag": "GUATEMALA · ECONOMÍA",
+       "head": "Arévalo anuncia que vetará el Presupuesto 2027",
+       "ko": "과테말라: 아레발로 대통령, 2027년 예산안 거부권 행사 예고",
+       "src": "Prensa Libre, Infobae, Swissinfo"
+      },
+      {
+       "tag": "PERÚ · SUCESOS",
+       "head": "Ocho militares mueren al caer un helicóptero en el VRAEM",
+       "ko": "페루 VRAEM에서 군 헬기 추락, 장병 8명 사망",
+       "src": "RPP, La República, Infobae"
+      },
+      {
+       "tag": "HAITÍ · SOCIEDAD",
+       "head": "Hambre récord: 6,35 millones de haitianos en riesgo",
+       "ko": "아이티 사상 최악의 기아: 635만 명 위기",
+       "src": "PMA, CIF, AP, Africanews"
+      }
+     ],
+     "vocab": [
+      "vetar",
+      "entregarse",
+      "el recorte",
+      "el sobreviviente",
+      "la pandilla"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-28.pdf",
+     "reels_en_2026-11-28.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-28.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-28.pdf",
+     "reels_es_2026-11-28.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-28.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-28",
+    "date_ko": "2026년 11월 28일 (토)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Saturday, November 28, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "MIDDLE EAST · IRAN",
+       "head": "Drone strike in Kuwait kills two Italians; Iran denies role",
+       "ko": "쿠웨이트 드론 공격으로 이탈리아인 2명 사망, 이란은 개입 부인",
+       "src": "CNN, Euronews, ABC News (AU), CNBC"
+      },
+      {
+       "tag": "EUROPE · UKRAINE",
+       "head": "EU summit ends without a deal on a €45bn Ukraine loan",
+       "ko": "EU 정상회의, 우크라이나 450억 유로 대출 합의 실패",
+       "src": "bne IntelliNews, Euromaidan Press"
+      },
+      {
+       "tag": "AFRICA · HEALTH",
+       "head": "Congo's Ebola cases pass 12,000",
+       "ko": "콩고민주공화국 에볼라 확진자 1만 2천 명 넘어",
+       "src": "Euronews, NPR, UPI, U.S. News"
+      },
+      {
+       "tag": "EUROPE · SECURITY",
+       "head": "Estonia to shut its road crossings with Russia on Dec 1",
+       "ko": "에스토니아, 12월 1일 러시아와의 도로 국경 폐쇄",
+       "src": "Al Jazeera, Meduza, United24"
+      },
+      {
+       "tag": "BRAZIL · ECONOMY",
+       "head": "Lula picks banker Trabuco as finance minister; stocks soar",
+       "ko": "룰라, 은행가 트라부코를 재무장관에 지명…주가 급등",
+       "src": "Infobae, swissinfo, Yahoo Noticias"
+      }
+     ],
+     "vocab": [
+      "to deny",
+      "summit",
+      "outbreak",
+      "foiled",
+      "to soar"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "sábado, 28 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "BRASIL · ECONOMÍA",
+       "head": "Lula nombra al banquero Trabuco ministro de Hacienda",
+       "ko": "룰라, 은행가 트라부쿠를 재무장관에 지명",
+       "src": "Infobae, swissinfo, Yahoo Noticias"
+      },
+      {
+       "tag": "ARGENTINA · POLÍTICA",
+       "head": "El Senado aprueba suspender las PASO de 2027",
+       "ko": "아르헨티나 상원, 2027년 예비선거(PASO) 중단 가결",
+       "src": "swissinfo, América Económica, CFIN"
+      },
+      {
+       "tag": "CHILE · MINERÍA",
+       "head": "Codelco castiga sus activos en US$ 4.820 millones",
+       "ko": "칠레 코델코, 자산 48억 2천만 달러 손상 처리",
+       "src": "BioBioChile, El Mostrador, DF"
+      },
+      {
+       "tag": "PERÚ · SUCESOS",
+       "head": "Cae helicóptero militar en el VRAEM: ocho muertos",
+       "ko": "페루 VRAEM에서 군 헬기 추락, 8명 사망",
+       "src": "Infobae Perú, Diario Correo, La República"
+      },
+      {
+       "tag": "COSTA RICA · EDUCACIÓN",
+       "head": "Un juzgado declara ilegal la huelga de docentes",
+       "ko": "코스타리카 법원, 교사 파업 불법 판결",
+       "src": "Infobae Costa Rica, UCR"
+      }
+     ],
+     "vocab": [
+      "nombrar",
+      "la media sanción",
+      "las pérdidas",
+      "estrellarse",
+      "la huelga"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-27.pdf",
+     "reels_en_2026-11-27.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-27.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-27.pdf",
+     "reels_es_2026-11-27.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-27.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-27",
+    "date_ko": "2026년 11월 27일 (금)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Friday, November 27, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "EUROPE · POLITICS",
+       "head": "EU leaders fail to agree on budget and Ukraine loan",
+       "ko": "EU 정상들, 예산과 우크라이나 대출 합의 실패",
+       "src": "AP via ABC News & The Hill, BNN Bloomberg"
+      },
+      {
+       "tag": "TRADE · WORLD",
+       "head": "China, Japan and others push back on U.S. tariff plan",
+       "ko": "중국·일본 등, 미국 관세 계획에 반발",
+       "src": "AP via WRTV, The Globe and Mail, Newsweek"
+      },
+      {
+       "tag": "AFRICA · EGYPT",
+       "head": "Fuel tanker fire kills 31 on a Cairo highway",
+       "ko": "카이로 고속도로 유조차 화재로 31명 사망",
+       "src": "AP via Washington Post, CBS News, Fox News"
+      },
+      {
+       "tag": "MIDDLE EAST · SHIPPING",
+       "head": "Iran says two oil tankers hit sea mines near Oman",
+       "ko": "이란 \"유조선 2척, 오만 인근서 기뢰에 부딪혀\"",
+       "src": "Reuters via U.S. News & Arab News, Shipping Herald"
+      },
+      {
+       "tag": "USA · WEATHER",
+       "head": "Thanksgiving storms disrupt U.S. holiday travel",
+       "ko": "추수감사절 폭풍으로 미국 연휴 교통 차질",
+       "src": "NBC News, Yahoo News, Weatherboy"
+      }
+     ],
+     "vocab": [
+      "budget",
+      "premise",
+      "to detain",
+      "to deny",
+      "to postpone"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "viernes, 27 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "ARGENTINA · POLÍTICA",
+       "head": "El Senado aprueba suspender las PASO de 2027",
+       "ko": "아르헨티나 상원, 2027년 예비선거(PASO) 중단 통과",
+       "src": "Perfil, Senado de la Nación, El Doce"
+      },
+      {
+       "tag": "ESPAÑA · ELECCIONES",
+       "head": "Feijóo, ganador del debate según las encuestas",
+       "ko": "여론조사 \"4자 토론 승자는 페이호\"",
+       "src": "El Español, El Plural, El Debate"
+      },
+      {
+       "tag": "ECUADOR · ELECCIONES",
+       "head": "Silencio electoral antes de las seccionales",
+       "ko": "에콰도르, 지방선거 앞두고 '선거 침묵' 기간",
+       "src": "CNE Ecuador, El Comercio, teleSUR"
+      },
+      {
+       "tag": "BOLIVIA · ECONOMÍA",
+       "head": "Choferes anuncian un paro indefinido por el diésel",
+       "ko": "볼리비아 운전기사들, 경유값 인상에 무기한 파업 예고",
+       "src": "Infobae, Panamericana, El Diario (Bolivia)"
+      },
+      {
+       "tag": "PERÚ · CLIMA",
+       "head": "Keiko Fujimori aplaza su viaje a Colombia",
+       "ko": "페루 게이코 후지모리 대통령, 콜롬비아 방문 연기",
+       "src": "RPP, El Peruano"
+      }
+     ],
+     "vocab": [
+      "aprobar",
+      "el ganador",
+      "el paro",
+      "aplazar",
+      "la inundación"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-26.pdf",
+     "reels_en_2026-11-26.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-26.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-26.pdf",
+     "reels_es_2026-11-26.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-26.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-26",
+    "date_ko": "2026년 11월 26일 (목)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Thursday, November 26, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "TRADE · USA & KOREA",
+       "head": "U.S. proposes new “overcapacity” tariffs on 14 economies",
+       "ko": "미국, 14개 경제권에 새 '과잉생산' 관세 제안",
+       "src": "Kyunghyang Shinmun, Edaily, Baker McKenzie, KPMG"
+      },
+      {
+       "tag": "AFRICA · HEALTH",
+       "head": "Ebola cases in Congo pass 12,000",
+       "ko": "콩고 에볼라 확진자 1만 2천 명 넘어",
+       "src": "AP via NPR & U.S. News, Euronews, ECDC"
+      },
+      {
+       "tag": "MIDDLE EAST · KUWAIT",
+       "head": "Two Italians killed in a drone attack in Kuwait",
+       "ko": "쿠웨이트 드론 공격으로 이탈리아인 2명 사망",
+       "src": "Kuwait Times, ABC News (Australia), Haaretz"
+      },
+      {
+       "tag": "EUROPE · WAR",
+       "head": "Kremlin says Ukraine is widening the war to new seas",
+       "ko": "크렘린 \"우크라이나가 전쟁을 새 바다로 넓힌다\"",
+       "src": "Reuters via Cyprus Mail & Yahoo, Daily Sabah"
+      },
+      {
+       "tag": "UK · SOCIETY",
+       "head": "UK net migration falls to 77,000",
+       "ko": "영국 순이민 7만 7천 명으로 감소",
+       "src": "ONS, Free Movement"
+      }
+     ],
+     "vocab": [
+      "tariff",
+      "outbreak",
+      "standoff",
+      "to widen",
+      "provisional"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "jueves, 26 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "ESPAÑA · ELECCIONES",
+       "head": "Debate a cuatro, tres días antes del 29N",
+       "ko": "스페인 총선 사흘 앞두고 4자 TV 토론",
+       "src": "El Economista, eldiario.es, El Plural"
+      },
+      {
+       "tag": "VENEZUELA · POLÍTICA",
+       "head": "Machado promete “justicia sin venganza”",
+       "ko": "마차도 \"복수 없는 정의\" 약속",
+       "src": "CNN en Español, Euronews, El Colombiano"
+      },
+      {
+       "tag": "ARGENTINA · POLÍTICA",
+       "head": "El Senado debate suspender las PASO de 2027",
+       "ko": "아르헨티나 상원, 2027년 예비선거(PASO) 중단 심의",
+       "src": "La Nación, A24, iProfesional"
+      },
+      {
+       "tag": "MÉXICO · SEGURIDAD",
+       "head": "Sheinbaum acusa a la DEA de “injerencia”",
+       "ko": "셰인바움 \"미 마약단속국(DEA)의 내정간섭\"",
+       "src": "Excélsior, El Financiero, 24 Horas"
+      },
+      {
+       "tag": "ESPAÑA · ECONOMÍA",
+       "head": "El salario mínimo quedará libre de IRPF",
+       "ko": "스페인 최저임금, 소득세(IRPF) 면제",
+       "src": "Infobae/EFE, Público, The Objective"
+      }
+     ],
+     "vocab": [
+      "la encuesta",
+      "la venganza",
+      "suspender",
+      "la injerencia",
+      "el sueldo"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-25.pdf",
+     "reels_en_2026-11-25.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-25.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-25.pdf",
+     "reels_es_2026-11-25.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-25.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-25",
+    "date_ko": "2026년 11월 25일 (수)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Wednesday, November 25, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "TECH · LAW",
+       "head": "A U.S. jury finds Huawei guilty of fraud and stealing secrets",
+       "ko": "미국 배심원단, 화웨이에 사기·기밀 절취 유죄 평결",
+       "src": "CNBC, PBS NewsHour, NBC News, Fortune"
+      },
+      {
+       "tag": "MIDDLE EAST · SAUDI ARABIA",
+       "head": "Houthis say they attacked a Saudi refinery and Riyadh",
+       "ko": "후티 반군 \"사우디 정유시설·리야드 공격\" 주장",
+       "src": "Reuters via The Star, Business Recorder, Türkiye Today"
+      },
+      {
+       "tag": "ENERGY · MARKETS",
+       "head": "Iran says tankers hit mines, but oil prices stay low",
+       "ko": "이란 \"유조선 기뢰 피격\" 주장에도 유가는 낮은 수준",
+       "src": "CNBC, Yahoo Finance, Nation Thailand"
+      },
+      {
+       "tag": "EUROPE · WAR",
+       "head": "Ukraine hits Russian refineries as Putin vows revenge",
+       "ko": "우크라이나, 러시아 정유시설 타격… 푸틴 \"보복 불가피\"",
+       "src": "Kyiv Independent, Al Jazeera, Euronews"
+      },
+      {
+       "tag": "RUSSIA · CORRUPTION",
+       "head": "A sitting Russian governor is arrested for the first time since 2022",
+       "ko": "러시아 현직 주지사, 2022년 이후 첫 체포",
+       "src": "The Moscow Times, Meduza"
+      }
+     ],
+     "vocab": [
+      "convict",
+      "acquit",
+      "intercept",
+      "retaliation",
+      "embezzle"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "miércoles, 25 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "COLOMBIA · SUCESOS",
+       "head": "Rescatan a todos los rehenes de un supermercado en Cartagena",
+       "ko": "콜롬비아 카르타헤나 슈퍼마켓 인질 전원 구출",
+       "src": "Infobae, El Universal, Univision, TRT Español"
+      },
+      {
+       "tag": "25N · SOCIEDAD",
+       "head": "Marchas en todo el mundo hispano contra la violencia machista",
+       "ko": "'여성폭력 추방의 날'… 스페인어권 곳곳에서 행진",
+       "src": "Pauta, N+, SDP Noticias, Actualidad Castellón"
+      },
+      {
+       "tag": "CUBA · SALUD",
+       "head": "La OMS ofrece ayuda a Cuba ante la crisis sanitaria",
+       "ko": "세계보건기구, 의료 위기 쿠바에 지원 제안",
+       "src": "CNN en Español (AP), Infobae (EFE), La Jornada"
+      },
+      {
+       "tag": "ARGENTINA · ECONOMÍA",
+       "head": "La inflación de octubre sube al 2,2 % y preocupa al Gobierno",
+       "ko": "아르헨티나 10월 물가 2.2% 상승… 정부 긴장",
+       "src": "El Cronista, La Política Online, Argentina.gob.ar"
+      },
+      {
+       "tag": "HAITÍ · SEGURIDAD",
+       "head": "Mueren tres soldados salvadoreños en la lucha contra las pandillas",
+       "ko": "아이티 갱단 소탕 작전서 엘살바도르 군인 3명 사망",
+       "src": "CNN en Español (AP), El Financiero, Yahoo Noticias"
+      }
+     ],
+     "vocab": [
+      "el rehén",
+      "el feminicidio",
+      "la escasez",
+      "acelerarse",
+      "desaparecido"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-24.pdf",
+     "reels_en_2026-11-24.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-24.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-24.pdf",
+     "reels_es_2026-11-24.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-24.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-24",
+    "date_ko": "2026년 11월 24일 (화)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Tuesday, November 24, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "TECH · MARKETS",
+       "head": "Nvidia brings back Jensen Huang as CEO, and its stock soars",
+       "ko": "엔비디아, 젠슨 황 CEO 복귀… 주가 급등",
+       "src": "CNBC, CNN, Yahoo Finance"
+      },
+      {
+       "tag": "EUROPE · SPAIN",
+       "head": "Spain votes on Sunday in a close snap election",
+       "ko": "스페인, 일요일 조기 총선… 초접전",
+       "src": "Bloomberg, El País, Demócrata"
+      },
+      {
+       "tag": "ASIA · DIPLOMACY",
+       "head": "India offers Nepal $1.6 billion after deadly floods",
+       "ko": "인도, 홍수 피해 네팔에 16억 달러 지원",
+       "src": "The Hans India, Asianet Newsable, QNC News"
+      },
+      {
+       "tag": "MIDDLE EAST · GULF",
+       "head": "Gulf shipping stays tense as the U.S. tightens its Iran blockade",
+       "ko": "미국, 이란 봉쇄 강화… 걸프 해역 긴장 지속",
+       "src": "USNI News, Gulf News, Reuters"
+      },
+      {
+       "tag": "COLOMBIA · PEACE",
+       "head": "Ten years on, Colombia's peace deal is only half done",
+       "ko": "콜롬비아 평화협정 10년… 이행은 절반에 그쳐",
+       "src": "El País (Colombia), Cambio, El Universal"
+      }
+     ],
+     "vocab": [
+      "reinstate",
+      "poll",
+      "aid package",
+      "vow",
+      "anniversary"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "martes, 24 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "ESPAÑA · ELECCIONES",
+       "head": "Recta final: España vota el domingo 29 de noviembre",
+       "ko": "막판 레이스: 스페인, 11월 29일 일요일 총선",
+       "src": "El País (40dB) vía Bloomberg, Demócrata, Latin Times"
+      },
+      {
+       "tag": "ECUADOR · ELECCIONES",
+       "head": "Ecuador elige alcaldes y prefectos el mismo domingo",
+       "ko": "에콰도르, 같은 날 시장·주지사 뽑는 지방선거",
+       "src": "CNE vía Teleamazonas, Primicias, El Comercio"
+      },
+      {
+       "tag": "COLOMBIA · PAZ",
+       "head": "Diez años del Acuerdo de Paz con las FARC",
+       "ko": "FARC 평화협정 10주년",
+       "src": "El País (Colombia), Cambio, El Universal"
+      },
+      {
+       "tag": "VENEZUELA · POLÍTICA",
+       "head": "El diálogo entre chavismo y oposición sigue sin fecha electoral",
+       "ko": "베네수엘라 여야 대화, 선거 날짜는 여전히 미정",
+       "src": "El Diario, CNN en Español (EFE), La Patilla"
+      },
+      {
+       "tag": "CHILE · POLÍTICA",
+       "head": "La aprobación de Kast sigue en mínimos",
+       "ko": "칠레 카스트 대통령 지지율, 최저 수준",
+       "src": "Cadem vía Emol, Meganoticias, T13"
+      }
+     ],
+     "vocab": [
+      "el sondeo",
+      "los comicios",
+      "adelantar",
+      "pactar",
+      "el desempleo"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-23.pdf",
+     "reels_en_2026-11-23.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-23.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-23.pdf",
+     "reels_es_2026-11-23.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-23.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-23",
+    "date_ko": "2026년 11월 23일 (월)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Monday, November 23, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "CLIMATE · COP31",
+       "head": "UN climate summit in Antalya ends with no deal",
+       "ko": "안탈리아 유엔 기후총회, 합의 없이 폐막",
+       "src": "UN News, CNN, CBS News"
+      },
+      {
+       "tag": "USA · IRAN",
+       "head": "Trump warns of new Iran strikes as Hormuz tension grows",
+       "ko": "트럼프, 이란 재공격 경고… 호르무즈 긴장 고조",
+       "src": "Iran International, CNN, CNBC"
+      },
+      {
+       "tag": "MEXICO · SECURITY",
+       "head": "Mexico captures cartel boss “Chapo Isidro”",
+       "ko": "멕시코, 마약 카르텔 두목 '차포 이시드로' 체포",
+       "src": "U.S. Justice Department, Newsweek, El Financiero"
+      },
+      {
+       "tag": "PERU · EARTHQUAKE",
+       "head": "Strong 6.7 quake in central Peru shakes Lima",
+       "ko": "페루 중부 규모 6.7 강진, 리마까지 흔들려",
+       "src": "IGP via RPP, Telemundo"
+      },
+      {
+       "tag": "TECH · UN",
+       "head": "Geneva talks on “killer robots” end with a modest step",
+       "ko": "제네바 '킬러 로봇' 회의, 작은 진전으로 마무리",
+       "src": "UN Geneva, OPB, Newsweek"
+      }
+     ],
+     "vocab": [
+      "consensus",
+      "blockade",
+      "fugitive",
+      "magnitude",
+      "binding"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "lunes, 23 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "MÉXICO · SEGURIDAD",
+       "head": "Capturan al “Chapo Isidro” en Sinaloa",
+       "ko": "시날로아에서 '차포 이시드로' 체포",
+       "src": "El Financiero, Newsweek, Departamento de Justicia de EE. UU."
+      },
+      {
+       "tag": "PERÚ · SISMO",
+       "head": "Sismo de magnitud 6,7 en Junín se siente en Lima",
+       "ko": "페루 후닌 규모 6.7 지진, 리마에서도 느껴져",
+       "src": "IGP vía RPP, Infobae, Telemundo"
+      },
+      {
+       "tag": "REGIÓN · ECONOMÍA",
+       "head": "América Latina crecerá poco en 2027, según Oxford Economics",
+       "ko": "옥스퍼드 이코노믹스 \"중남미, 2027년 저성장\"",
+       "src": "UPI, The Rio Times"
+      },
+      {
+       "tag": "IGLESIA · VIAJE",
+       "head": "El papa León XIV cierra su gira por Uruguay, Argentina y Perú",
+       "ko": "교황 레오 14세, 우루과이·아르헨티나·페루 순방 마무리",
+       "src": "Vatican News, Buenos Aires Times"
+      },
+      {
+       "tag": "CLIMA · COP31",
+       "head": "La COP31 termina sin acuerdo y Panamá critica el resultado",
+       "ko": "COP31 합의 없이 종료… 파나마 \"최소한만 협상해선 안 돼\"",
+       "src": "Noticias ONU, CNN"
+      }
+     ],
+     "vocab": [
+      "detener",
+      "el sismo",
+      "el crecimiento",
+      "la gira",
+      "la cumbre"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-22.pdf",
+     "reels_en_2026-11-22.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-22.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-22.pdf",
+     "reels_es_2026-11-22.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-22.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-22",
+    "date_ko": "2026년 11월 22일 (일)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Sunday, November 22, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "CLIMATE · COP31",
+       "head": "COP31 climate summit ends without a deal",
+       "ko": "COP31 기후 정상회의, 합의 없이 폐막",
+       "src": "Phys.org (AFP), Euronews, Al Jazeera"
+      },
+      {
+       "tag": "IRAN · SECURITY",
+       "head": "Tanker attacks and a “dirty bomb” warning raise Gulf tensions",
+       "ko": "유조선 공격과 '더티밤' 경고로 걸프 긴장 고조",
+       "src": "The National, wire reports"
+      },
+      {
+       "tag": "MEXICO · CRIME",
+       "head": "Mexico arrests ‘El Chapo Isidro’; violence erupts in Sinaloa",
+       "ko": "멕시코, '엘 차포 이시드로' 체포… 시날로아에서 폭력 사태",
+       "src": "AP, CBS News, RTÉ"
+      },
+      {
+       "tag": "TECH · SECURITY",
+       "head": "‘Killer robot’ talks in Geneva fall short of binding rules",
+       "ko": "제네바 '킬러 로봇' 회담, 구속력 있는 규칙엔 못 미쳐",
+       "src": "NPR, Reuters"
+      },
+      {
+       "tag": "MARKETS · AI",
+       "head": "AI stock sell-off shakes Wall Street",
+       "ko": "AI 주식 급락, 월가를 흔들다",
+       "src": "AP, Morningstar"
+      }
+     ],
+     "vocab": [
+      "consensus",
+      "to leak",
+      "fugitive",
+      "binding",
+      "sell-off"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "domingo, 22 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "MÉXICO · SEGURIDAD",
+       "head": "Capturan a ‘El Chapo Isidro’ y estalla la violencia en Sinaloa",
+       "ko": "'엘 차포 이시드로' 체포, 시날로아에서 폭력 사태 발생",
+       "src": "AP, CBS News, RTÉ"
+      },
+      {
+       "tag": "OEA · POLÍTICA",
+       "head": "La OEA convoca el TIAR contra el crimen organizado",
+       "ko": "미주기구(OEA), 조직범죄 대응 위해 TIAR 소집",
+       "src": "El Observador, la diaria, La Nación"
+      },
+      {
+       "tag": "PERÚ · SISMO",
+       "head": "Sismo de magnitud 6,7 en Junín se siente en Lima",
+       "ko": "후닌에서 규모 6.7 지진, 리마에서도 감지",
+       "src": "El Comercio, Infobae, AP"
+      },
+      {
+       "tag": "COLOMBIA · ECONOMÍA",
+       "head": "La economía colombiana creció solo 0,5% en el tercer trimestre",
+       "ko": "콜롬비아 경제, 3분기 0.5% 성장에 그쳐",
+       "src": "El País (Cali), Portafolio, Valora Analitik"
+      },
+      {
+       "tag": "FÚTBOL · CONMEBOL",
+       "head": "Boca Juniors, campeón de la Copa Sudamericana",
+       "ko": "보카 주니어스, 코파 수다메리카나 우승",
+       "src": "beIN Sports, RPP, Yahoo Noticias"
+      }
+     ],
+     "vocab": [
+      "detener",
+      "la abstención",
+      "el sismo",
+      "el trimestre",
+      "vencer"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-21.pdf",
+     "reels_en_2026-11-21.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-21.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-21.pdf",
+     "reels_es_2026-11-21.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-21.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-21",
+    "date_ko": "2026년 11월 21일 (토)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Saturday, November 21, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "CHINA · DIPLOMACY",
+       "head": "Trump, Xi and Putin hold first-ever three-way summit",
+       "ko": "트럼프·시진핑·푸틴, 사상 첫 3자 정상회담",
+       "src": "Al Jazeera, SCMP, Euronews"
+      },
+      {
+       "tag": "WORLD · JUSTICE",
+       "head": "World Court rules Myanmar committed genocide against the Rohingya",
+       "ko": "국제사법재판소, 미얀마의 로힝야 집단학살 인정",
+       "src": "HRW, RFA, Al Jazeera, OPB"
+      },
+      {
+       "tag": "UKRAINE · WAR",
+       "head": "Russian missiles hit Kyiv's bridges over the Dnipro",
+       "ko": "러시아 미사일, 키이우 드니프로강 다리 타격",
+       "src": "Kyiv Independent, Meduza, Reuters via The Star"
+      },
+      {
+       "tag": "EUROPE · SECURITY",
+       "head": "Estonia to close its border crossings with Russia",
+       "ko": "에스토니아, 러시아와의 국경 검문소 폐쇄",
+       "src": "Al Jazeera, Meduza, Interfax"
+      },
+      {
+       "tag": "CLIMATE · COP31",
+       "head": "COP31 climate talks in Turkey run into overtime",
+       "ko": "튀르키예 COP31 기후 협상, 연장전 돌입",
+       "src": "Hürriyet Daily News, Climate Action, UNEP"
+      }
+     ],
+     "vocab": [
+      "summit",
+      "ruling",
+      "to disrupt",
+      "indefinite",
+      "draft"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "sábado, 21 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "VENEZUELA · DEFENSA",
+       "head": "Hegseth visita Caracas y anuncia cooperación militar",
+       "ko": "헤그세스 미 국방장관, 카라카스 방문해 군사 협력 발표",
+       "src": "Euronews, Emol, ITV, The Defense Post"
+      },
+      {
+       "tag": "GUATEMALA · SEGURIDAD",
+       "head": "El Congreso ratifica el estado de sitio en Zacapa e Izabal",
+       "ko": "과테말라 의회, 사카파·이사발 계엄(estado de sitio) 비준",
+       "src": "Emisoras Unidas, AGN, El Mundo"
+      },
+      {
+       "tag": "PERÚ · SOCIEDAD",
+       "head": "El papa León XIV vuelve a su “patria adoptiva”",
+       "ko": "교황 레오 14세, ‘제2의 고향’ 페루 방문",
+       "src": "El Peruano, Primicias, crhoy, EWTN"
+      },
+      {
+       "tag": "ECUADOR · ELECCIONES",
+       "head": "Ecuador se prepara para las elecciones seccionales del 29 de noviembre",
+       "ko": "에콰도르, 11월 29일 지방선거 준비",
+       "src": "Primicias, El Comercio, Vistazo, Extra"
+      },
+      {
+       "tag": "EL SALVADOR · HAITÍ",
+       "head": "Tropas salvadoreñas pasan a la ofensiva contra pandillas en Haití",
+       "ko": "엘살바도르 군, 아이티 갱단 소탕 공세로 전환",
+       "src": "El Nuevo Día, El Mundo (SV), AP vía Telemundo, Primicias"
+      }
+     ],
+     "vocab": [
+      "reanudar",
+      "ratificar",
+      "el estado de sitio",
+      "los comicios",
+      "la pandilla"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-20.pdf",
+     "reels_en_2026-11-20.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-20.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-20.pdf",
+     "reels_es_2026-11-20.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-20.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-20",
+    "date_ko": "2026년 11월 20일 (금)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Friday, November 20, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "ASIA · APEC",
+       "head": "Trump heads home from Asia without a China trade deal",
+       "ko": "트럼프, 중국과 무역 합의 없이 아시아 순방 마무리",
+       "src": "CNBC, The Week, China Briefing"
+      },
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Putin rules out truces after the Crimean Bridge attacks",
+       "ko": "푸틴, 크림대교 공격 이후 휴전 협상 거부",
+       "src": "Reuters via Yahoo News, Infobae, Diario Las Américas"
+      },
+      {
+       "tag": "EUROPE · ESTONIA",
+       "head": "Estonia will close its road crossings with Russia",
+       "ko": "에스토니아, 러시아와의 도로 국경 검문소 폐쇄",
+       "src": "Al Jazeera, Meduza, IBTimes UK"
+      },
+      {
+       "tag": "MIDDLE EAST · IRAQ",
+       "head": "Deadline day in Iraq for an Iran-backed militia",
+       "ko": "이라크, 친이란 민병대에 철수 시한 마지막 날",
+       "src": "Al Jazeera, Shafaq News, Kurdistan24"
+      },
+      {
+       "tag": "CLIMATE · COP31",
+       "head": "COP31 reaches its last scheduled day, still divided",
+       "ko": "COP31, 예정된 마지막 날까지 이견 팽팽",
+       "src": "Gulf News, Dhaka Tribune, Down To Earth"
+      }
+     ],
+     "vocab": [
+      "truce",
+      "to rule out",
+      "arson",
+      "stronghold",
+      "phaseout"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "viernes, 20 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "ESPAÑA · ELECCIONES",
+       "head": "Última semana de campaña: el PP lidera, pero la distancia se acorta",
+       "ko": "스페인 총선 마지막 주: 국민당 선두지만 격차 좁혀져",
+       "src": "Demócrata, Ara, Sigma Dos"
+      },
+      {
+       "tag": "COSTA RICA · EDUCACIÓN",
+       "head": "Laura Fernández llama “vagabundos” a docentes en huelga",
+       "ko": "코스타리카 대통령, 파업 교사들을 “부랑자”라 불러 논란",
+       "src": "CRHoy, La Nación, Diario Extra"
+      },
+      {
+       "tag": "COLOMBIA · ECONOMÍA",
+       "head": "Arranca la negociación del salario mínimo de 2027",
+       "ko": "콜롬비아, 2027년 최저임금 협상 시작",
+       "src": "La Silla Vacía, La FM"
+      },
+      {
+       "tag": "GUATEMALA · PRESUPUESTO",
+       "head": "El Congreso debate un presupuesto récord para 2027",
+       "ko": "과테말라 의회, 사상 최대 2027년 예산안 심의",
+       "src": "AGN, Revista E&N, ConsultorSalud"
+      },
+      {
+       "tag": "PERÚ · SOCIEDAD",
+       "head": "León XIV se despide de Perú ante más de un millón de fieles",
+       "ko": "레오 14세 교황, 100만 명 넘는 신자 앞에서 페루와 작별",
+       "src": "Telesur, El Peruano, EWTN Noticias"
+      }
+     ],
+     "vocab": [
+      "la encuesta",
+      "la huelga",
+      "el plazo",
+      "aprobar",
+      "despedirse"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "langs": {
+    "en": [
+     "newsletter_en_2026-11-19.pdf",
+     "reels_en_2026-11-19.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-11-19.mp4"
+    ],
+    "es": [
+     "newsletter_es_2026-11-19.pdf",
+     "reels_es_2026-11-19.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-11-19.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-11-19",
+    "date_ko": "2026년 11월 19일 (목)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Thursday, November 19, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "CHINA · APEC SUMMIT",
+       "head": "Xi hosts Trump in Shenzhen as APEC leaders meet",
+       "ko": "시진핑, APEC 정상회의 열린 선전에서 트럼프 맞이",
+       "src": "Al Jazeera, AP, SCMP"
+      },
+      {
+       "tag": "MIDDLE EAST · GULF",
+       "head": "U.S. and Iran trade strikes, testing a fragile ceasefire",
+       "ko": "미국·이란 공습 주고받아… 위태로운 휴전 시험대",
+       "src": "AP/NPR, Anadolu, Morning Star"
+      },
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Ukraine hits the Crimean Bridge in a record drone attack",
+       "ko": "우크라이나, 사상 최대 드론 공격으로 크림대교 타격",
+       "src": "AP/NPR, Al Jazeera, Global News"
+      },
+      {
+       "tag": "MIDDLE EAST · SANCTIONS",
+       "head": "UK and Australia sanction West Bank settlement actors",
+       "ko": "영국·호주, 요르단강 서안 정착촌 관련자 제재",
+       "src": "Anadolu, Morning Star, Havana Times"
+      },
+      {
+       "tag": "WORLD · PROTESTS",
+       "head": "Workers and students take to the streets",
+       "ko": "거리로 나선 노동자와 학생들",
+       "src": "Morning Star, Euronews, Havana Times"
+      }
+     ],
+     "vocab": [
+      "summit",
+      "ceasefire",
+      "to retaliate",
+      "breakthrough",
+      "wage"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "jueves, 19 de noviembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "MÉXICO · DIPLOMACIA",
+       "head": "Sheinbaum en la APEC: Xi, Carney y un breve saludo a Trump",
+       "ko": "APEC의 셰인바움: 시진핑·카니 회담, 트럼프와는 짧은 인사",
+       "src": "Expansión, Publimetro, UnoTV"
+      },
+      {
+       "tag": "CHILE · SOCIEDAD",
+       "head": "La CUT y la Confech marchan contra el Presupuesto 2027 de Kast",
+       "ko": "칠레 CUT·Confech, 카스트 정부 2027년 예산안 반대 행진",
+       "src": "El Desconcierto, Latin Times, Pauta, Prensa Latina"
+      },
+      {
+       "tag": "VENEZUELA · POLÍTICA",
+       "head": "Cierra el plazo para aspirar al nuevo Tribunal Supremo",
+       "ko": "베네수엘라, 새 대법원 판사 지원 마감",
+       "src": "El Diario, Finanzas Digital, La Patilla"
+      },
+      {
+       "tag": "HAITÍ · SEGURIDAD",
+       "head": "Haití y El Salvador firman un acuerdo de cooperación",
+       "ko": "아이티·엘살바도르, 안보 협력 협정 체결",
+       "src": "EFE, El Mundo, The Star"
+      },
+      {
+       "tag": "GUATEMALA · SALUD",
+       "head": "El brote de sarampión deja 53 muertos en Guatemala",
+       "ko": "과테말라 홍역 유행, 사망자 53명",
+       "src": "EFE, OPS"
+      }
+     ],
+     "vocab": [
+      "la cumbre",
+      "el recorte",
+      "el plazo",
+      "la pandilla",
+      "el brote"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-11-18",
    "langs": {
     "en": [
