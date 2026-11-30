@@ -102,7 +102,8 @@ small{{color:#666}}h3{{margin:8px 0 3px;font-size:13pt}}h3+*{{break-before:avoid
 def build(C, code):
     d=f"{ROOT}/newsletters/{DATE}/{code}"; os.makedirs(d,exist_ok=True)
     import json
-    hs=slides(C)
+    import card_layout  # card news + reels in the Dainer's Club editorial design (old slides()/reel_html() kept for reference)
+    hs=card_layout.slides(C, LOGO, PUB, DATE_KO)
     for i,h in enumerate(hs,1): open(f"{d}/_s{i:02d}.html","w").write(h)
     # A4 PDF: Dainer's Club InDesign-style layout (tools/pdf_layout.py); old pdf_html() kept for reference only
     import pdf_layout
@@ -117,7 +118,7 @@ def build(C, code):
         print("IDML skipped:", ex)
     subprocess.run(["node",f"{ROOT}/tools/render.js",d,str(len(hs)),f"newsletter_{code}_{DATE}.pdf"],check=True)
     for i in range(1,len(hs)+1):
-        open(f"{d}/_r{i:02d}.html","w").write(reel_html(C, f"{d}/slide_{i:02d}.png"))
+        open(f"{d}/_r{i:02d}.html","w").write(card_layout.reel_html(C, f"{d}/slide_{i:02d}.png", LOGO, DATE_KO))
     subprocess.run(["node",f"{ROOT}/tools/render.js",d,str(len(hs)),"reels"],check=True)
     for f in os.listdir(d):
         if f.startswith("_") and f.endswith(".html"): os.remove(f"{d}/{f}")
