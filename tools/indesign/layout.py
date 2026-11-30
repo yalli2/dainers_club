@@ -17,12 +17,13 @@ def P(*runs, leading=None, align="left", before=0, after=0, indent=0, first=0, *
 
 def build(C, out, accent="ED6942", logo=None, date_ko=""):
     K = C["ko"]; d = Doc(); lang = C["lang"]
+    TITLE = C["title"].replace("DAINERS", "DAINER\u2019S")
     T = dict(kw="KEY WORDS", bg="BEHIND THE STORY", lead="LEAD STORY", glance="TODAY AT A GLANCE", src="Source: ", ans="Answers", talk="TALK ABOUT IT", news="World News") if lang == "en" else \
         dict(kw="PALABRAS CLAVE", bg="CONTEXTO", lead="NOTICIA PRINCIPAL", glance="HOY EN BREVE", src="Fuente: ", ans="Respuestas", talk="HABLEMOS", news="Noticias")
     total_pages = 5
     def footer(p):
         d.line(p, M, PH - 34, PW - M, PH - 34, RULE, 0.5)
-        d.text(p, M, PH - 30, 300, 14, [P(R(f"{C['title']}  ·  {C['date']}", SANS, "Regular", 7, LIGHT, tracking=20))])
+        d.text(p, M, PH - 30, 300, 14, [P(R(f"{TITLE}  ·  {C['date']}", SANS, "Regular", 7, LIGHT, tracking=20))])
         d.text(p, PW - M - 200, PH - 30, 200, 14, [P(R(f"{p+1} / {total_pages}", SANS, "Semibold", 7, LIGHT), align="right")])
     def section(p, y, en, ko, color=accent):
         d.rect(p, M, y + 2, 4, 15, fill=color)
@@ -65,7 +66,7 @@ def build(C, out, accent="ED6942", logo=None, date_ko=""):
     d.rect(p, 0, 0, PW, 6, fill=accent)
     d.line(p, M, 46, PW - M, 46, INK, 0.75)
     d.text(p, M, 52, CW, 14, [P(R(C["date"].upper(), SANS, "Semibold", 7.5, INK, tracking=140), R("     " + date_ko, KO, "Regular", 7.5, GRAY))])
-    d.text(p, M, 66, CW - 64, 40, [P(R(C["title"].rsplit(" ", 2)[0] + " ", SERIF, "Regular", 31 if lang == "en" else 28, INK, tracking=-10), R(" ".join(C["title"].rsplit(" ", 2)[1:]), SERIF, "Bold", 31 if lang == "en" else 28, INK, tracking=-10))])
+    d.text(p, M, 66, CW - 64, 40, [P(R(TITLE.rsplit(" ", 2)[0] + " ", SERIF, "Regular", 31 if lang == "en" else 28, INK, tracking=-10), R(" ".join(TITLE.rsplit(" ", 2)[1:]), SERIF, "Bold", 31 if lang == "en" else 28, INK, tracking=-10))])
     if logo: d.image(p, PW - M - 54, 66, 54, 54, logo)
     d.line(p, M, 128, PW - M, 128, INK, 2.2)
     d.line(p, M, 131.5, PW - M, 131.5, INK, 0.5)
