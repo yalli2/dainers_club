@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-30",
+ "date_ko": "2026년 11월 30일 (월)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Monday, November 30, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "SPAIN · ELECTION",
+    "head": "Sánchez concedes as Spain's right wins a majority",
+    "ko": "스페인 우파 과반 확보, 산체스 패배 인정",
+    "src": "AP, RTVE, The Objective"
+   },
+   {
+    "tag": "GAZA · SECURITY",
+    "head": "Israel approves a first international force for Gaza",
+    "ko": "이스라엘, 가자지구 첫 국제안정화군 투입 승인",
+    "src": "Axios, Times of Israel, CNBC"
+   },
+   {
+    "tag": "SAUDI ARABIA · YEMEN",
+    "head": "Houthis claim a strike on Jeddah as Pakistan sends troops",
+    "ko": "후티, 제다항 공격 주장… 파키스탄은 사우디에 병력 파견",
+    "src": "Reuters, The New Arab, The Defense Post"
+   },
+   {
+    "tag": "PHILIPPINES · JUSTICE",
+    "head": "Duterte's trial at the ICC is set to open today",
+    "ko": "두테르테 전 대통령, 오늘 ICC 재판 시작 예정",
+    "src": "ICC, Euronews, Philstar"
+   },
+   {
+    "tag": "DR CONGO · HEALTH",
+    "head": "Congo's deadliest Ebola outbreak is still out of control",
+    "ko": "콩고민주공화국 최악의 에볼라, 여전히 통제 불능",
+    "src": "ECDC, WHO, Al Jazeera, AP"
+   }
+  ],
+  "vocab": [
+   "to concede",
+   "majority",
+   "to disarm",
+   "witness",
+   "outbreak"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "lunes, 30 de noviembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "ESPAÑA · ELECCIONES",
+    "head": "El PP gana el 29-N y suma mayoría con Vox",
+    "ko": "스페인 11·29 총선: 국민당 승리, 복스와 과반 확보",
+    "src": "RTVE, The Objective, El Constitucional"
+   },
+   {
+    "tag": "MÉXICO · SUCESOS",
+    "head": "Sismo de magnitud 6,8 sacude Chiapas y activa la alerta en la CDMX",
+    "ko": "멕시코 치아파스 규모 6.8 지진, 멕시코시티 경보 울려",
+    "src": "SSN, La Jornada, Infobae, El Financiero"
+   },
+   {
+    "tag": "ARGENTINA · ECONOMÍA",
+    "head": "Argentina entra en recesión técnica y Milei culpa al Mundial",
+    "ko": "아르헨티나 ‘기술적 경기침체’ 진입… 밀레이는 월드컵 탓",
+    "src": "El Mostrador, Naiz, La Nación"
+   },
+   {
+    "tag": "VENEZUELA · POLÍTICA",
+    "head": "Un mes después del regreso de Machado, cambia el tablero",
+    "ko": "마차도 귀국 한 달, 베네수엘라 정치 지형 변화",
+    "src": "CNN en Español, Semana, France 24"
+   },
+   {
+    "tag": "COLOMBIA · SEGURIDAD",
+    "head": "Coche bomba en Villavicencio: crece la presión sobre las disidencias",
+    "ko": "콜롬비아 비야비센시오 차량 폭탄 테러, 반군 잔당에 압박",
+    "src": "AP, AFP, Canal 26"
+   }
+  ],
+  "vocab": [
+   "el escaño",
+   "el sismo",
+   "la recesión",
+   "la encuesta",
+   "herido/a"
+  ]
+ }
+}
