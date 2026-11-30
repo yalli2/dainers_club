@@ -104,7 +104,17 @@ def build(C, code):
     import json
     hs=slides(C)
     for i,h in enumerate(hs,1): open(f"{d}/_s{i:02d}.html","w").write(h)
-    open(f"{d}/_pdf.html","w").write(pdf_html(C))
+    # A4 PDF: Dainer's Club InDesign-style layout (tools/pdf_layout.py); old pdf_html() kept for reference only
+    import pdf_layout
+    open(f"{d}/_pdf.html","w").write(pdf_layout.pdf_html(C, LOGO, PUB, DATE_KO))
+    # Editable InDesign file of the same layout
+    try:
+        sys.path.insert(0, f"{ROOT}/tools/indesign")
+        import layout as idml_layout
+        idml_layout.build(C, f"{d}/indesign_{code}_{DATE}.idml", accent="#ED6942" if C["lang"]=="en" else "#32B16C",
+                          logo=f"{ROOT}/assets/dain_logo.jpg", date_ko=DATE_KO)
+    except Exception as ex:
+        print("IDML skipped:", ex)
     subprocess.run(["node",f"{ROOT}/tools/render.js",d,str(len(hs)),f"newsletter_{code}_{DATE}.pdf"],check=True)
     for i in range(1,len(hs)+1):
         open(f"{d}/_r{i:02d}.html","w").write(reel_html(C, f"{d}/slide_{i:02d}.png"))

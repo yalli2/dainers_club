@@ -259,7 +259,7 @@ function strip(){
 
 function edCard(day,l){
   const m=day.meta&&day.meta[l],L=LANG[l];
-  const r=fileOf(day,l,"reels_"),v=fileOf(day,l,"video_"),pdf=fileOf(day,l,"newsletter_"),sl=slidesOf(day,l);
+  const r=fileOf(day,l,"reels_"),v=fileOf(day,l,"video_"),pdf=fileOf(day,l,"newsletter_"),idml=fileOf(day,l,"indesign_"),sl=slidesOf(day,l);
   const first=r||v,poster=sl[0]?path(day.date,l,sl[0]):"";
   const heads=m&&m.stories&&m.stories.length?`<ul class="heads">${m.stories.map(s=>`<li><div class="tg">${esc(s.tag)}</div><div class="hd">${esc(s.head)}</div>${s.ko?`<div class="ko">${esc(s.ko)}</div>`:""}</li>`).join("")}</ul>${m.vocab&&m.vocab.length?`<div class="vocab">${m.vocab.map(w=>`<span>${esc(w)}</span>`).join("")}</div>`:""}`
     :`<p class="nometa">이날의 헤드라인은 카드뉴스와 PDF에서 확인하세요.</p>`;
@@ -274,6 +274,7 @@ function edCard(day,l){
    <div class="acts">
      ${sl.length?`<button class="pri" data-slides="${l}">🗂 카드뉴스 ${sl.length}장</button>`:""}
      ${pdf?`<a href="${path(day.date,l,pdf)}" target="_blank" rel="noopener">📄 PDF 보기</a><a href="${path(day.date,l,pdf)}" download>⬇ PDF</a>`:""}
+     ${idml?`<a href="${path(day.date,l,idml)}" download>🎨 InDesign</a>`:""}
      ${r?`<a href="${path(day.date,l,r)}" download>⬇ 릴스 영상</a>`:""}
    </div>
   </article>`;
