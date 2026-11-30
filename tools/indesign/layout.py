@@ -65,16 +65,15 @@ def build(C, out, accent="ED6942", logo=None, date_ko=""):
     d.rect(p, 0, 0, PW, 6, fill=accent)
     d.line(p, M, 46, PW - M, 46, INK, 0.75)
     d.text(p, M, 52, CW, 14, [P(R(C["date"].upper(), SANS, "Semibold", 7.5, INK, tracking=140), R("     " + date_ko, KO, "Regular", 7.5, GRAY))])
-    d.text(p, M, 70 if lang == "en" else 66, CW - 64, 40, [P(R(C["title"].rsplit(" ", 2)[0] + " ", SERIF, "Regular", 31 if lang == "en" else 28, INK, tracking=-10), R(" ".join(C["title"].rsplit(" ", 2)[1:]), SERIF, "Bold", 31 if lang == "en" else 28, INK, tracking=-10))])
+    d.text(p, M, 66, CW - 64, 40, [P(R(C["title"].rsplit(" ", 2)[0] + " ", SERIF, "Regular", 31 if lang == "en" else 28, INK, tracking=-10), R(" ".join(C["title"].rsplit(" ", 2)[1:]), SERIF, "Bold", 31 if lang == "en" else 28, INK, tracking=-10))])
     if logo: d.image(p, PW - M - 54, 66, 54, 54, logo)
     d.line(p, M, 128, PW - M, 128, INK, 2.2)
     d.line(p, M, 131.5, PW - M, 131.5, INK, 0.5)
-    if lang == "es":
-        # Korean title under the masthead at 50% of the masthead size
-        d.text(p, M, 104, CW - 64, 22, [P(R(K["title"], KO, "Bold", 14, INK))])
-        d.text(p, M, 138, CW, 16, [P(R(C["sub"], SERIF, "Italic", 10, GRAY), R("   ·   스페인어 학습자를 위한 스페인·중남미 뉴스", KO, "Regular", 8.5, GRAY))])
-    else:
-        d.text(p, M, 138, CW, 16, [P(R(C["sub"], SERIF, "Italic", 10, GRAY), R("   ·   " + K["title"] + " — " + K["sub"], KO, "Regular", 8.5, GRAY))])
+    # Korean title under the masthead at 50% of the masthead size
+    ts = 31 if lang == "en" else 28
+    d.text(p, M, 104, CW - 64, 22, [P(R(K["title"], KO, "Bold", ts / 2, INK))])
+    ko_sub = "영어 학습자를 위한 세계 뉴스" if lang == "en" else "스페인어 학습자를 위한 스페인·중남미 뉴스"
+    d.text(p, M, 138, CW, 16, [P(R(C["sub"], SERIF, "Italic", 10, GRAY), R("   ·   " + ko_sub, KO, "Regular", 8.5, GRAY))])
     # lead story left, glance right
     lw = CW * 0.64; gx = M + lw + 20; gw = CW - lw - 20
     s0, k0 = C["stories"][0], K["stories"][0]
