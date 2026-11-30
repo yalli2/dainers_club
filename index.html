@@ -191,6 +191,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
 
 <script>
 const OWNER="yalli2",REPO="dainers_club",BRANCH="main";
+const MAST=t=>String(t).replace(/DAINERS CLUB/g,"DAINER’S CLUB").replace(/Dainers Club/g,"Dainer’s Club");
 const LANG={en:{name:"English",title:"DAILY DAINER’S CLUB",sub:"영어 학습자를 위한 세계 뉴스"},es:{name:"Español",title:"DIARIO DE DAINER’S CLUB",sub:"스페인어 학습자를 위한 스페인어권 뉴스"}};
 const WD=["일","월","화","수","목","금","토"];
 let DAYS=[],cur=0,lang="all",rlang="all";
@@ -265,7 +266,7 @@ function edCard(day,l){
   const heads=m&&m.stories&&m.stories.length?`<ul class="heads">${m.stories.map(s=>`<li><div class="tg">${esc(s.tag)}</div><div class="hd">${esc(s.head)}</div>${s.ko?`<div class="ko">${esc(s.ko)}</div>`:""}</li>`).join("")}</ul>${m.vocab&&m.vocab.length?`<div class="vocab">${m.vocab.map(w=>`<span>${esc(w)}</span>`).join("")}</div>`:""}`
     :`<p class="nometa">이날의 헤드라인은 카드뉴스와 PDF에서 확인하세요.</p>`;
   return `<article class="ed ${l}">
-   <div class="bar"><span class="flag">${l.toUpperCase()}</span><div><h3>${esc(m&&m.title||L.title)}</h3><small>${esc(m&&m.sub_ko||L.sub)}${m&&m.date?" · "+esc(m.date):""}</small></div></div>
+   <div class="bar"><span class="flag">${l.toUpperCase()}</span><div><h3>${esc(MAST(m&&m.title||L.title))}</h3><small>${esc(m&&m.sub_ko||L.sub)}${m&&m.date?" · "+esc(m.date):""}</small></div></div>
    <div class="edbody">
      <div>${first?`<div class="player"><video controls playsinline preload="metadata" poster="${poster}" src="${path(day.date,l,first)}" data-r="${r?path(day.date,l,r):""}" data-v="${v?path(day.date,l,v):""}"></video></div>
        ${r&&v?`<div class="mtabs"><button class="on" data-k="r">릴스 9:16</button><button data-k="v">피드 4:5</button></div>`:""}`:`<div class="nometa">영상이 없어요.</div>`}</div>
@@ -322,7 +323,7 @@ function buildReels(){
   const list=reelList();
   $("rfeed").innerHTML=list.map((x,i)=>{const m=x.d.meta&&x.d.meta[x.l];const h=m&&m.stories?m.stories.slice(0,2).map(s=>esc(s.ko||s.head)).join(" · "):"";
     return `<div class="ritem"><video playsinline loop preload="${i<2?"auto":"none"}" data-src="${x.src}"${i<2?` src="${x.src}"`:""}></video><div class="tap">❚❚</div>
-    <div class="rinfo"><span class="flag" style="background:var(--${x.l})">${x.l.toUpperCase()}</span><b>${kdate(x.d.date)} · ${esc(m&&m.title||LANG[x.l].title)}</b>${h?`<div>${h}</div>`:""}</div></div>`}).join("")||'<div class="ritem" style="color:#fff">릴스가 없어요.</div>';
+    <div class="rinfo"><span class="flag" style="background:var(--${x.l})">${x.l.toUpperCase()}</span><b>${kdate(x.d.date)} · ${esc(MAST(m&&m.title||LANG[x.l].title))}</b>${h?`<div>${h}</div>`:""}</div></div>`}).join("")||'<div class="ritem" style="color:#fff">릴스가 없어요.</div>';
   if(io)io.disconnect();
   io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target.querySelector("video");if(!v)return;
     if(e.isIntersecting&&e.intersectionRatio>.6){if(!v.src)v.src=v.dataset.src;v.currentTime=0;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})});
