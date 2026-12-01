@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-01",
+ "date_ko": "2026년 12월 1일 (화)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Tuesday, December 1, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "CHINA · NORTH KOREA",
+    "head": "Kim Jong Un makes his first state visit to China",
+    "ko": "김정은, 첫 중국 ‘국빈 방문’… 시진핑과 정상회담",
+    "src": "AP, ABC News, NBC News"
+   },
+   {
+    "tag": "IRAN · HORMUZ",
+    "head": "Iran says three tankers hit mines in the Strait of Hormuz",
+    "ko": "이란 “호르무즈 해협서 유조선 3척 기뢰 피격” 주장",
+    "src": "CNBC, ABC News, Anadolu"
+   },
+   {
+    "tag": "UKRAINE · WAR",
+    "head": "Rare daytime strike on Kyiv kills four, wounds 32",
+    "ko": "키이우에 이례적 ‘낮 시간’ 공습… 4명 사망·32명 부상",
+    "src": "Reuters, AP, Ukrinform"
+   },
+   {
+    "tag": "UN · LEBANON",
+    "head": "UN report: Israel may have committed crimes against humanity in Lebanon",
+    "ko": "유엔 “이스라엘, 레바논서 반인도적 범죄 저질렀을 가능성”",
+    "src": "OHCHR, AP, NPR, France 24"
+   },
+   {
+    "tag": "ESTONIA · RUSSIA",
+    "head": "Estonia shuts its road border with Russia",
+    "ko": "에스토니아, 러시아와의 도로 국경 폐쇄",
+    "src": "CNBC, Al Jazeera, UPI"
+   }
+  ],
+  "vocab": [
+   "to pledge",
+   "unverified",
+   "debris",
+   "displacement",
+   "sabotage"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "martes, 1 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "ESPAÑA · POLÍTICA",
+    "head": "PP y Vox preparan la negociación para investir a Feijóo",
+    "ko": "국민당·복스, 페이호오 총리 선출 협상 준비",
+    "src": "Infobae, El Debate, Mundiario"
+   },
+   {
+    "tag": "CHILE · ECONOMÍA",
+    "head": "El desempleo en Chile llega al 10 %, el más alto en cinco años",
+    "ko": "칠레 실업률 10%… 5년여 만에 최고",
+    "src": "BioBioChile, Bloomberg Línea, El Dínamo"
+   },
+   {
+    "tag": "VENEZUELA · POLÍTICA",
+    "head": "Machado presenta su plan y promete atraer inversión extranjera",
+    "ko": "마차도, 국정 계획 발표… “외국인 투자 적극 유치”",
+    "src": "France 24, AFP, Infobae"
+   },
+   {
+    "tag": "MÉXICO · POLÍTICA",
+    "head": "Sheinbaum celebra ocho años de la “4T” con 30 logros",
+    "ko": "셰인바움, ‘제4의 변혁’ 8주년… 30가지 성과 발표",
+    "src": "Infobae, Excélsior, El Universal"
+   },
+   {
+    "tag": "CARIBE · SUCESOS",
+    "head": "EE. UU. ataca otra lancha en el Caribe: seis muertos",
+    "ko": "미군, 카리브해서 또 쾌속정 공격… 6명 사망",
+    "src": "AP, La Tercera, Semana, Público"
+   }
+  ],
+  "vocab": [
+   "la investidura",
+   "el desempleo",
+   "la inversión",
+   "el logro",
+   "la prueba"
+  ]
+ }
+}
