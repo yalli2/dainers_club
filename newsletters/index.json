@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-02.idml",
+     "newsletter_en_2026-12-02.pdf",
+     "reels_en_2026-12-02.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-02.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-02.idml",
+     "newsletter_es_2026-12-02.pdf",
+     "reels_es_2026-12-02.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-02.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-02",
+    "date_ko": "2026년 12월 2일 (수)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Wednesday, December 2, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "NATO · UKRAINE",
+       "head": "Rubio warns NATO the Ukraine war could spread",
+       "ko": "루비오 “우크라이나 전쟁, 다른 나라로 번질 수 있다” 나토에 경고",
+       "src": "CNBC, Al Jazeera, NATO"
+      },
+      {
+       "tag": "UAE · SUDAN",
+       "head": "UAE quits the four-nation group trying to end Sudan's war",
+       "ko": "UAE, 수단 내전 종식 위한 ‘4개국 협의체’ 탈퇴",
+       "src": "Reuters, Al Jazeera, The National"
+      },
+      {
+       "tag": "RUSSIA · IRAN",
+       "head": "WSJ: Russian experts help Iran build long-range missile parts",
+       "ko": "WSJ “러시아 전문가들, 이란 장거리 미사일 부품 제작 지원”",
+       "src": "WSJ via Iran International, Yahoo News, NV"
+      },
+      {
+       "tag": "USA · TECH",
+       "head": "Nvidia's Jensen Huang questioned by Congress over chips in China",
+       "ko": "엔비디아 젠슨 황, 중국 반도체 유출 문제로 의회 청문",
+       "src": "CNBC, Al Jazeera, Fortune"
+      },
+      {
+       "tag": "INDIA · POLITICS",
+       "head": "India's lower house votes to grow parliament to 850 seats",
+       "ko": "인도 하원, 의석 850석으로 늘리는 법안 통과",
+       "src": "Al Jazeera, PRS India"
+      }
+     ],
+     "vocab": [
+      "spillover",
+      "to withdraw",
+      "component",
+      "to smuggle",
+      "to reserve"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "miércoles, 2 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "ARGENTINA · ECONOMÍA",
+       "head": "Milei envía al Senado el acuerdo comercial con EE. UU.",
+       "ko": "밀레이, 미국과의 무역협정 상원에 제출",
+       "src": "Prensa Latina, Canal 26, Diario Popular"
+      },
+      {
+       "tag": "PANAMÁ · JUSTICIA",
+       "head": "Arranca el juicio a los hijos de Martinelli por el caso Blue Apple",
+       "ko": "파나마, 마르티넬리 전 대통령 두 아들 ‘블루 애플’ 재판 시작",
+       "src": "La Estrella de Panamá, TVN, Prensa Latina"
+      },
+      {
+       "tag": "MÉXICO · SUCESOS",
+       "head": "Lluvias en Tijuana y Rosarito: 256 personas en albergues",
+       "ko": "티후아나·로사리토 폭우… 256명 대피소로",
+       "src": "El Heraldo de México, La Jornada, El Imparcial"
+      },
+      {
+       "tag": "MÉXICO · ECONOMÍA",
+       "head": "Sheinbaum pide a Nestlé un precio justo por el café de Chiapas",
+       "ko": "셰인바움, 네슬레에 “치아파스 커피 제값 줘야”",
+       "src": "La Jornada, Imagen Radio, Nación321"
+      },
+      {
+       "tag": "REGIÓN · TECNOLOGÍA",
+       "head": "La Cepal pide “soberanía digital” en inteligencia artificial",
+       "ko": "유엔 라틴아메리카경제위원회 “AI ‘디지털 주권’ 키워야”",
+       "src": "EFE vía Infobae, Forbes Centroamérica, DPL News"
+      }
+     ],
+     "vocab": [
+      "el arancel",
+      "el juicio",
+      "el albergue",
+      "el intermediario",
+      "la empresa"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-01",
    "langs": {
     "en": [
