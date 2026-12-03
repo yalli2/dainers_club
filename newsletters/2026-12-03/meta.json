@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-03",
+ "date_ko": "2026년 12월 3일 (목)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Thursday, December 3, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "USA · TECH",
+    "head": "Nvidia's Jensen Huang testifies in public before the Senate",
+    "ko": "엔비디아 젠슨 황, 상원에서 첫 공개 증언",
+    "src": "CNBC, CBS News, Senate Banking Committee"
+   },
+   {
+    "tag": "USA · LAW",
+    "head": "Supreme Court hears its biggest gun case in years",
+    "ko": "미 대법원, 수년 만의 최대 총기 사건 심리",
+    "src": "SCOTUSblog, PBS NewsHour, Axios"
+   },
+   {
+    "tag": "USA · HEALTH",
+    "head": "U.S. proposes its first official definition of ultra-processed food",
+    "ko": "미국, ‘초가공식품’ 첫 공식 정의안 발표",
+    "src": "CNBC, HHS, Food Business News"
+   },
+   {
+    "tag": "ISRAEL · POLITICS",
+    "head": "Eisenkot races a deadline to form Israel's next government",
+    "ko": "아이젠코트, 이스라엘 새 정부 구성 시한 임박",
+    "src": "Reuters, Times of Israel, Deccan Herald"
+   },
+   {
+    "tag": "LEBANON · SYRIA",
+    "head": "Assad-era general wanted over 2013 gas attacks heads to France",
+    "ko": "2013년 화학무기 공격 혐의 아사드 측근 장성, 프랑스로",
+    "src": "Reuters, Times of Israel, The National"
+   }
+  ],
+  "vocab": [
+   "witness",
+   "ruling",
+   "draft",
+   "deadline",
+   "to extradite"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "jueves, 3 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "BRASIL · ECONOMÍA",
+    "head": "La economía de Brasil cae por primera vez desde 2021",
+    "ko": "브라질 경제, 2021년 이후 처음 역성장",
+    "src": "IBGE, InfoMoney, EFE"
+   },
+   {
+    "tag": "PARAGUAY · JUSTICIA",
+    "head": "Detienen a la ex primera dama Leticia Ocampos por el caso Ueno Bank",
+    "ko": "파라과이 전 영부인 레티시아 오캄포스, ‘우에노 은행’ 사건으로 체포",
+    "src": "EFE, RPP, Milenio"
+   },
+   {
+    "tag": "BOLIVIA · TRANSPORTE",
+    "head": "Paro indefinido de transportistas por el precio del diésel",
+    "ko": "볼리비아, 경유 가격 반발 운수업계 무기한 파업",
+    "src": "teleSUR, eju.tv, Todo Jujuy"
+   },
+   {
+    "tag": "REGIÓN · CLIMA",
+    "head": "La FAO reúne a la región en Santiago para enfrentar El Niño",
+    "ko": "FAO, 엘니뇨 대응 위해 산티아고에 중남미 당국자 소집",
+    "src": "EFE, OMM (WMO), Primicias"
+   },
+   {
+    "tag": "PERÚ · GASTRONOMÍA",
+    "head": "Kjolle, de Lima, es el mejor restaurante de América Latina",
+    "ko": "리마의 ‘크졸레’, 중남미 최고 레스토랑 선정",
+    "src": "The 50 Best (PR Newswire), EFE"
+   }
+  ],
+  "vocab": [
+   "el PIB",
+   "detener",
+   "el paro",
+   "prever",
+   "el anfitrión"
+  ]
+ }
+}
