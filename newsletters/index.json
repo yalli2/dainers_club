@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-04.idml",
+     "newsletter_en_2026-12-04.pdf",
+     "reels_en_2026-12-04.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-04.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-04.idml",
+     "newsletter_es_2026-12-04.pdf",
+     "reels_es_2026-12-04.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-04.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-04",
+    "date_ko": "2026년 12월 4일 (금)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Friday, December 4, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "USA · TECH",
+       "head": "Senators from both parties grill Nvidia's Jensen Huang",
+       "ko": "여야 상원의원들, 엔비디아 젠슨 황 집중 추궁",
+       "src": "Reuters, NPR, Tom's Hardware"
+      },
+      {
+       "tag": "NATO · UKRAINE",
+       "head": "Rubio tells NATO allies Russia is not serious about peace",
+       "ko": "루비오 “러시아는 평화 협상에 진지하지 않다”",
+       "src": "Reuters"
+      },
+      {
+       "tag": "GAZA · SECURITY",
+       "head": "First foreign troops prepare to enter Gaza",
+       "ko": "가자지구에 첫 외국군 투입 준비",
+       "src": "The Defense Post, Jewish Insider, Al-Monitor"
+      },
+      {
+       "tag": "USA · ECONOMY",
+       "head": "U.S. jobless claims fall to lowest level since 1969",
+       "ko": "미국 신규 실업수당 청구, 1969년 이후 최저",
+       "src": "U.S. Labor Department, Reuters"
+      },
+      {
+       "tag": "NORWAY · WORLD",
+       "head": "Trump says the Nobel Peace Prize is 'politically controlled'",
+       "ko": "트럼프 “노벨평화상은 정치적으로 통제된다”",
+       "src": "Reuters"
+      }
+     ],
+     "vocab": [
+      "to grill",
+      "ally",
+      "deployment",
+      "layoff",
+      "to renew"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "viernes, 4 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "MERCOSUR · ECONOMÍA",
+       "head": "Cumbre del Mercosur en Montevideo con tensiones internas",
+       "ko": "몬테비데오 메르코수르 정상회의, 내부 갈등 속 개막",
+       "src": "EFE, Presidencia de Uruguay, BioBioChile"
+      },
+      {
+       "tag": "BRASIL · JUSTICIA",
+       "head": "El Supremo juzga la ley que podría reducir la pena de Bolsonaro",
+       "ko": "브라질 대법원, 보우소나루 형량 줄일 수 있는 법 심리 시작",
+       "src": "Agência Brasil, Correio da Manhã, O Povo"
+      },
+      {
+       "tag": "VENEZUELA · POLÍTICA",
+       "head": "Edmundo González vuelve a Venezuela tras 26 meses de exilio",
+       "ko": "에드문도 곤살레스, 26개월 망명 끝내고 베네수엘라로",
+       "src": "EFE, MercoPress, Latin Times"
+      },
+      {
+       "tag": "MÉXICO · COMERCIO",
+       "head": "Sheinbaum: el T-MEC sigue y México negocia aranceles",
+       "ko": "셰인바움 “USMCA는 계속, 관세는 협상 중”",
+       "src": "Presidencia de México, Expansión, UnoTV"
+      },
+      {
+       "tag": "GUATEMALA · CULTURA",
+       "head": "Un poeta garífuna gana el Premio de Literaturas Indígenas",
+       "ko": "가리푸나 시인, 아메리카 원주민 문학상 수상",
+       "src": "EFE, Emisoras Unidas, FIL Guadalajara"
+      }
+     ],
+     "vocab": [
+      "la cumbre",
+      "la pena",
+      "el exilio",
+      "el arancel",
+      "el jurado"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-03",
    "langs": {
     "en": [
