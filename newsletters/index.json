@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-05.idml",
+     "newsletter_en_2026-12-05.pdf",
+     "reels_en_2026-12-05.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-05.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-05.idml",
+     "newsletter_es_2026-12-05.pdf",
+     "reels_es_2026-12-05.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-05.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-05",
+    "date_ko": "2026년 12월 5일 (토)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Saturday, December 5, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "USA · ECONOMY",
+       "head": "U.S. economy unexpectedly loses 6,000 jobs in November",
+       "ko": "미국, 11월 일자리 예상 밖 6천 개 감소",
+       "src": "U.S. Bureau of Labor Statistics, CNBC, Morningstar"
+      },
+      {
+       "tag": "CLIMATE · WORLD",
+       "head": "UN says the strongest El Niño on record will last into 2027",
+       "ko": "유엔 “관측 사상 가장 강한 엘니뇨, 2027년까지 이어진다”",
+       "src": "WMO, ABC News, U.S. News"
+      },
+      {
+       "tag": "UKRAINE · WAR",
+       "head": "Russia strikes Kyiv for a fifth straight day",
+       "ko": "러시아, 닷새 연속 키이우 공격",
+       "src": "Kyiv Post, Kyiv Independent, ABC News"
+      },
+      {
+       "tag": "SOUTH AFRICA · CRIME",
+       "head": "Police find 122 bodies in Cape Town funeral fraud case",
+       "ko": "남아공 케이프타운, 장례업체 사기 사건서 시신 122구 발견",
+       "src": "IOL, The Citizen, Stuff"
+      },
+      {
+       "tag": "NATO · SECURITY",
+       "head": "Poland warns NATO it lacks enough air defense",
+       "ko": "폴란드 “나토, 방공망이 부족하다” 경고",
+       "src": "Reuters, FDD"
+      }
+     ],
+     "vocab": [
+      "to expect",
+      "drought",
+      "to urge",
+      "fraud",
+      "airspace"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "sábado, 5 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "MERCOSUR · ECONOMÍA",
+       "head": "Milei asume la presidencia del Mercosur y choca con Lula",
+       "ko": "밀레이, 메르코수르 의장국 맡고 룰라와 충돌",
+       "src": "Infobae, El Cronista, La Gaceta"
+      },
+      {
+       "tag": "MERCOSUR · MALVINAS",
+       "head": "Los cinco presidentes apoyan a Argentina sobre las Malvinas",
+       "ko": "다섯 정상, 말비나스(포클랜드) 문제로 아르헨티나 지지",
+       "src": "La Gaceta, Examedia"
+      },
+      {
+       "tag": "VENEZUELA · POLÍTICA",
+       "head": "Edmundo González ya está en Venezuela y peregrina con Machado",
+       "ko": "에드문도 곤살레스 귀국, 마차도와 순례 길에",
+       "src": "RPP, Noticias Caracol, Portada Nacional"
+      },
+      {
+       "tag": "ECONOMÍA · REGIÓN",
+       "head": "OCDE: Perú crecerá más que nadie y Chile entrará en recesión",
+       "ko": "OECD “페루 성장률 중남미 1위, 칠레는 경기 침체”",
+       "src": "OCDE, Yahoo Noticias, La Tercera"
+      },
+      {
+       "tag": "CULTURA · UNESCO",
+       "head": "Las alfombras de flores, Patrimonio de la Humanidad",
+       "ko": "꽃 카펫 전통, 유네스코 인류무형문화유산 등재",
+       "src": "UNESCO, UnoTV, N+"
+      }
+     ],
+     "vocab": [
+      "asumir",
+      "respaldar",
+      "encabezar",
+      "prever",
+      "el patrimonio"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-04",
    "langs": {
     "en": [
