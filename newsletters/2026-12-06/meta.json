@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-06",
+ "date_ko": "2026년 12월 6일 (일)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Sunday, December 6, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "RUSSIA · ACCIDENT",
+    "head": "Blast at Russia's top nuclear research center kills five",
+    "ko": "러시아 최대 핵연구센터서 폭발…5명 사망",
+    "src": "Al Jazeera, RFE/RL, The Defense Post, SCMP"
+   },
+   {
+    "tag": "USA · JUSTICE",
+    "head": "John Bolton gets six months in prison over secret files",
+    "ko": "존 볼턴 전 안보보좌관, 기밀 유출로 징역 6개월",
+    "src": "ABA Journal, Scripps News, The Daily Record"
+   },
+   {
+    "tag": "MIDDLE EAST · SECURITY",
+    "head": "Tension rises in the Strait of Hormuz",
+    "ko": "호르무즈 해협 긴장 고조",
+    "src": "gCaptain, Air & Space Forces Magazine, The Star (WSJ), Al Jazeera"
+   },
+   {
+    "tag": "PAKISTAN · SECURITY",
+    "head": "Militants attack a giant gold mine project and take hostages",
+    "ko": "파키스탄 대형 금광 사업장 무장 공격…인질 억류",
+    "src": "Reuters via CTV News, The Star, ThePrint"
+   },
+   {
+    "tag": "AUSTRALIA · NATURE",
+    "head": "Shark attack kills a young surfer in New South Wales",
+    "ko": "호주 뉴사우스웨일스서 상어 공격…20대 서퍼 숨져",
+    "src": "Bloomberg, Euronews"
+   }
+  ],
+  "vocab": [
+   "blast",
+   "to sentence",
+   "to rescue",
+   "hostage",
+   "coast"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "domingo, 6 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "VENEZUELA · POLÍTICA",
+    "head": "Machado y González llegan a Guanare entre fe y tensión",
+    "ko": "마차도·곤살레스, 신앙과 긴장 속 과나레 도착",
+    "src": "El Impulso, Artículo 14, El Nacional, La República"
+   },
+   {
+    "tag": "ARGENTINA · MEMORIA",
+    "head": "Identifican a 11 desaparecidos de La Perla, en Córdoba",
+    "ko": "아르헨티나 코르도바, ‘라 페를라’ 실종자 11명 신원 확인",
+    "src": "Ámbito, Perfil, La Capital"
+   },
+   {
+    "tag": "CUBA · SUCESOS",
+    "head": "Naufragio del Halima: cubanos recogen mercancía en la costa",
+    "ko": "쿠바 앞바다 ‘할리마호’ 침몰…주민들 해안서 물건 수거",
+    "src": "Mundo Marítimo, Telemundo 51, Periódico Cubano"
+   },
+   {
+    "tag": "ECONOMÍA · REGIÓN",
+    "head": "Perú asume la Alianza del Pacífico y se abren mercados a las pymes",
+    "ko": "페루, 태평양동맹 의장국 맡아…중소기업 수출길 넓힌다",
+    "src": "24 Horas, Diario del Sur, Prensa Latina"
+   },
+   {
+    "tag": "URUGUAY · SOCIEDAD",
+    "head": "El pasaporte uruguayo, el más fuerte del Cono Sur",
+    "ko": "우루과이 여권, 남미 남부서 가장 강해",
+    "src": "En Perspectiva, Immigrant Invest"
+   }
+  ],
+  "vocab": [
+   "reencontrarse",
+   "hallar",
+   "el naufragio",
+   "exportar",
+   "el puesto"
+  ]
+ }
+}
