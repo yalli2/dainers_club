@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-07",
+ "date_ko": "2026년 12월 7일 (월)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Monday, December 7, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "PAKISTAN · SECURITY",
+    "head": "Reko Diq siege ends: nine dead, over 1,000 workers rescued",
+    "ko": "레코딕 인질 사태 종료…9명 사망, 직원 1,000여 명 구출",
+    "src": "Dawn, The Express Tribune, Geo News, Reuters"
+   },
+   {
+    "tag": "MIDDLE EAST · SECURITY",
+    "head": "Iran claims five tankers exploded in the Strait of Hormuz",
+    "ko": "이란 “호르무즈 해협서 유조선 5척 폭발”",
+    "src": "The Times of Israel, Air & Space Forces Magazine, Al Jazeera"
+   },
+   {
+    "tag": "FRANCE · POLITICS",
+    "head": "A small-town mayor shakes up France's 2027 race",
+    "ko": "칸 시장, 프랑스 2027 대선판 흔들어",
+    "src": "Euronews, Ifop-Fiducial, OpinionWay"
+   },
+   {
+    "tag": "USA · CULTURE",
+    "head": "Judge lets the Kennedy Center close for two years",
+    "ko": "美 법원, 케네디센터 2년 휴관 허용",
+    "src": "AP, Axios, CBS News, The Daily Record"
+   },
+   {
+    "tag": "DR CONGO · CONFLICT",
+    "head": "Rebels move toward Uvira as residents flee",
+    "ko": "콩고민주공화국 반군, 우비라로 진격…주민 피란",
+    "src": "AP via Arab News, The Standard"
+   }
+  ],
+  "vocab": [
+   "to evacuate",
+   "to claim",
+   "poll",
+   "renovation",
+   "to flee"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "lunes, 7 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "PERÚ · ELECCIONES",
+    "head": "Quince regiones votan en segunda vuelta y Piura queda en vilo",
+    "ko": "페루 15개 지역 결선투표…피우라는 초박빙",
+    "src": "La República, Infobae, Diario Correo, RPP"
+   },
+   {
+    "tag": "MÉXICO · POLÍTICA",
+    "head": "Miles marchan para exigir un INE «ciudadano» e independiente",
+    "ko": "멕시코 수천 명 “시민의 독립적인 INE를” 행진",
+    "src": "adn40, El Financiero, TV Azteca, Quadratín"
+   },
+   {
+    "tag": "COLOMBIA · ECONOMÍA",
+    "head": "Avanza la «Ley de Rescate Fiscal»: más IVA y nuevos impuestos",
+    "ko": "콜롬비아 ‘재정 구제법’ 1차 관문 통과…부가세 인상",
+    "src": "El Colombiano, Moncloa.com"
+   },
+   {
+    "tag": "PERÚ · SUCESOS",
+    "head": "Lluvias en Piura: el Ejército rescata vecinos en botes",
+    "ko": "페루 피우라 폭우…군이 보트로 주민 구조",
+    "src": "Caretas, El Peruano, Andina"
+   },
+   {
+    "tag": "DEPORTES · FÚTBOL",
+    "head": "Palmeiras gana su cuarta Copa Libertadores",
+    "ko": "파우메이라스, 코파 리베르타도레스 네 번째 우승",
+    "src": "beIN Sports, Telemundo, Buenos Aires Herald, Emol"
+   }
+  ],
+  "vocab": [
+   "exigir",
+   "el impuesto",
+   "inundar",
+   "vencer",
+   "la segunda vuelta"
+  ]
+ }
+}
