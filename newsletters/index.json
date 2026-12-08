@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-08.idml",
+     "newsletter_en_2026-12-08.pdf",
+     "reels_en_2026-12-08.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-08.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-08.idml",
+     "newsletter_es_2026-12-08.pdf",
+     "reels_es_2026-12-08.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-08.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-08",
+    "date_ko": "2026년 12월 8일 (화)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Tuesday, December 8, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "ISRAEL · POLITICS",
+       "head": "Eisenkot forms a government to replace Netanyahu",
+       "ko": "아이젠코트, 네타냐후 대체할 정부 구성",
+       "src": "Deccan Herald, Al-Monitor, Newsweek, The Jerusalem Post"
+      },
+      {
+       "tag": "SAUDI ARABIA · SECURITY",
+       "head": "Houthi drone hits Riyadh's Faisaliah Tower",
+       "ko": "후티 드론, 리야드 ‘파이살리아 타워’ 타격",
+       "src": "Al Jazeera, The National, Times of Israel, Saudi Gazette"
+      },
+      {
+       "tag": "GAZA · CONFLICT",
+       "head": "Hamas confirms its military chief was killed",
+       "ko": "하마스, 군사 조직 수장 사망 확인",
+       "src": "Al Jazeera, PBS NewsHour, SCMP, Deccan Chronicle"
+      },
+      {
+       "tag": "PAKISTAN · INDIA",
+       "head": "Pakistan blames India's spy agency for mine attack",
+       "ko": "파키스탄 “인도 정보기관이 광산 공격 배후”",
+       "src": "Geo News, Arab News, Radio Pakistan, Siasat, Castanet"
+      },
+      {
+       "tag": "MALAYSIA · MIGRATION",
+       "head": "Malaysia sends 1,450 Myanmar nationals home by ship",
+       "ko": "말레이시아, 미얀마인 1,450명 군함으로 송환",
+       "src": "UNI India, SCMP, NY1/AP, The Star"
+      }
+     ],
+     "vocab": [
+      "coalition",
+      "to threaten",
+      "to accuse",
+      "to suspend",
+      "to repatriate"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "martes, 8 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "ARGENTINA · ECONOMÍA",
+       "head": "La UCA calcula que la pobreza llegó al 43,4 %",
+       "ko": "아르헨티나 가톨릭대(UCA) “빈곤율 43.4%”",
+       "src": "Tiempo Argentino, El Cronista, Perfil, Letra P"
+      },
+      {
+       "tag": "BRASIL · POLÍTICA",
+       "head": "El Supremo avala una ley que podría reducir la pena de Bolsonaro",
+       "ko": "브라질 대법원, 보우소나루 형량 줄일 수 있는 법 인정",
+       "src": "Bloomberg Línea, Perfil, SCMP, La Nación (CR)"
+      },
+      {
+       "tag": "GUATEMALA · POLÍTICA",
+       "head": "Arévalo pide a la ONU vigilar las elecciones de 2027",
+       "ko": "과테말라 아레발로 “유엔, 2027 선거 지켜봐 달라”",
+       "src": "Demócrata, Rio Times, Prensa Libre, AGN"
+      },
+      {
+       "tag": "CUBA · SUCESOS",
+       "head": "Un piloto canadiense lanza volantes sobre La Habana",
+       "ko": "캐나다 조종사, 아바나 상공에 전단 살포",
+       "src": "El Comercio, Vanguardia, Metro Puerto Rico, CubaNet"
+      },
+      {
+       "tag": "COLOMBIA · SOCIEDAD",
+       "head": "Diez años de paz con las FARC: la violencia cambió de forma",
+       "ko": "콜롬비아 FARC 평화협정 10년…폭력은 모습만 바꿔",
+       "src": "UnoTV, La Silla Vacía, Diario del Sur, El Salto"
+      }
+     ],
+     "vocab": [
+      "la pobreza",
+      "la condena",
+      "vigilar",
+      "aterrizar",
+      "el acuerdo de paz"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-07",
    "langs": {
     "en": [
