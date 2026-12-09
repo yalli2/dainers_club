@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-09",
+ "date_ko": "2026년 12월 9일 (수)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Wednesday, December 9, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "GERMANY · POLITICS",
+    "head": "Far-right AfD wins a state premiership for the first time",
+    "ko": "극우 AfD, 사상 처음 독일 주(州) 총리 배출",
+    "src": "Euronews, Israel Hayom, Commerzbank Research, Reuters"
+   },
+   {
+    "tag": "USA · POLITICS",
+    "head": "Trump threatens troop and aid cuts over a shutdown",
+    "ko": "트럼프 “셧다운 땐 해외 주둔군·원조 끊겠다”",
+    "src": "Euronews, CTV News, The National, Kyiv Independent"
+   },
+   {
+    "tag": "USA · ECONOMY",
+    "head": "The Fed is expected to raise interest rates",
+    "ko": "미 연준, 금리 인상 전망",
+    "src": "Morningstar, Bloomberg Government, EY, CBS News"
+   },
+   {
+    "tag": "AUSTRALIA · TECH",
+    "head": "Woolworths hack puts 14 million records at risk",
+    "ko": "호주 울워스 해킹… 고객 기록 1,400만 건 위험",
+    "src": "BleepingComputer, SBS News, Insurance Journal, TechRadar"
+   },
+   {
+    "tag": "USA · COURTS",
+    "head": "Supreme Court hears Arizona voter citizenship case",
+    "ko": "미 대법원, 애리조나 ‘시민권 증명’ 선거법 심리",
+    "src": "Ballotpedia, AP via ABA Journal, Constitution Center, Bloomberg Law"
+   }
+  ],
+  "vocab": [
+   "ballot",
+   "deadline",
+   "rate hike",
+   "data breach",
+   "to register"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "miércoles, 9 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "BOLIVIA · SUCESOS",
+    "head": "Atacan una clínica para liberar a un jefe criminal brasileño",
+    "ko": "볼리비아, 브라질 범죄 두목 빼내려 병원 습격",
+    "src": "Excélsior, Primicias, SCMP, Caretas/Europa Press"
+   },
+   {
+    "tag": "VENEZUELA · ECONOMÍA",
+    "head": "La Casa Blanca advierte a Machado sobre los acuerdos petroleros",
+    "ko": "백악관, 마차도에 “석유 계약 손대지 말라” 경고",
+    "src": "Axios, Primicias, MercoPress, Rio Times"
+   },
+   {
+    "tag": "EL SALVADOR · HAITÍ",
+    "head": "Soldados salvadoreños entran en Carrefour, bastión de pandillas",
+    "ko": "엘살바도르 군, 아이티 갱단 거점 카르푸르 진입",
+    "src": "Al Jazeera, Africanews, SCMP, Rio Times"
+   },
+   {
+    "tag": "ARGENTINA · POLÍTICA",
+    "head": "Pérez Esquivel llama a formar un gran frente de izquierda",
+    "ko": "노벨평화상 페레스 에스키벨 “거대한 좌파 연합 만들자”",
+    "src": "Tiempo Argentino, Perfil, La Nación, ABC News"
+   },
+   {
+    "tag": "COLOMBIA · SOCIEDAD",
+    "head": "Unos 8 millones de pasajeros volarán en fin de año",
+    "ko": "콜롬비아, 연말 항공 여행객 약 800만 명",
+    "src": "Noticias RCN, Pulzo, Aviacionline, RTVC"
+   }
+  ],
+  "vocab": [
+   "frustrar",
+   "advertir",
+   "la pandilla",
+   "el frente",
+   "el pasajero"
+  ]
+ }
+}
