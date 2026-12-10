@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-10",
+ "date_ko": "2026년 12월 10일 (목)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Thursday, December 10, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "USA · ECONOMY",
+    "head": "The Fed raises rates and signals more hikes",
+    "ko": "미 연준, 금리 인상… 추가 인상도 예고",
+    "src": "CNBC, PBS/AP, Bloomberg, Federal Reserve"
+   },
+   {
+    "tag": "USA · POLITICS",
+    "head": "Shutdown looms as the Senate vote fails",
+    "ko": "미 상원 표결 실패… 셧다운 임박",
+    "src": "Washington Post, U.S. News/Reuters, The Hill, Yahoo News"
+   },
+   {
+    "tag": "ISRAEL · POLITICS",
+    "head": "Knesset votes on Eisenkot's new government",
+    "ko": "이스라엘 의회, 아이젠코트 새 정부 신임 투표",
+    "src": "Times of Israel, Al Jazeera, France 24, JNS"
+   },
+   {
+    "tag": "SAUDI ARABIA · SECURITY",
+    "head": "Houthi strike damages Riyadh's Kingdom Tower",
+    "ko": "후티 공격에 리야드 랜드마크 ‘킹덤 타워’ 피해",
+    "src": "Euronews, ABC News (Australia), NBC News/Reuters"
+   },
+   {
+    "tag": "MADAGASCAR · JUSTICE",
+    "head": "Ex-president Rajoelina rejects terror-funding charges",
+    "ko": "마다가스카르 전 대통령 라조엘리나 “테러 자금 혐의 부인”",
+    "src": "Reuters via The Star, ThePrint, Citizen Digital, Euronews"
+   }
+  ],
+  "vocab": [
+   "unanimous",
+   "to loom",
+   "confidence vote",
+   "landmark",
+   "arrest warrant"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "jueves, 10 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "PERÚ · POLÍTICA",
+    "head": "Diputados votan la censura del canciller Carlos Espá",
+    "ko": "페루 하원, 카를로스 에스파 외무장관 불신임 표결",
+    "src": "El Comercio, RPP, La República, Forbes Perú"
+   },
+   {
+    "tag": "URUGUAY · POLÍTICA",
+    "head": "Empate 65 a 65: la ministra Lustemberg sigue en su cargo",
+    "ko": "65대 65 동률… 우루과이 보건장관 유임",
+    "src": "Subrayado, Teledoce, Caras y Caretas"
+   },
+   {
+    "tag": "VENEZUELA · SUCESOS",
+    "head": "Incautan casi 3,9 toneladas de cocaína cerca de La Tortuga",
+    "ko": "베네수엘라, 라토르투가섬 인근서 코카인 약 3.9톤 압수",
+    "src": "EFE/Infobae, AFP, El Nacional, teleSUR"
+   },
+   {
+    "tag": "MÉXICO · ECONOMÍA",
+    "head": "La inflación sube a 3,88 % en noviembre",
+    "ko": "멕시코 11월 물가 상승률 3.88%로 올라",
+    "src": "Excélsior, El Contribuyente, Publimetro, TV Azteca"
+   },
+   {
+    "tag": "BRASIL · ECONOMÍA",
+    "head": "Brasil mantiene la tasa Selic en 13,75 %",
+    "ko": "브라질, 기준금리(셀릭) 13.75% 동결",
+    "src": "SpaceMoney, ISTOÉ, Suno, Revista Oeste"
+   }
+  ],
+  "vocab": [
+   "la censura",
+   "el empate",
+   "incautar",
+   "el alza",
+   "mantener"
+  ]
+ }
+}
