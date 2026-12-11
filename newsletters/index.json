@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-11.idml",
+     "newsletter_en_2026-12-11.pdf",
+     "reels_en_2026-12-11.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-11.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-11.idml",
+     "newsletter_es_2026-12-11.pdf",
+     "reels_es_2026-12-11.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-11.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-11",
+    "date_ko": "2026년 12월 11일 (금)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Friday, December 11, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "ISRAEL · POLITICS",
+       "head": "Eisenkot wins vote and replaces Netanyahu",
+       "ko": "아이젠코트, 신임 투표 통과… 네타냐후 시대 마감",
+       "src": "Al Jazeera, GV Wire, European Jewish Press, Yeni Şafak"
+      },
+      {
+       "tag": "UKRAINE · WAR",
+       "head": "Car bomb in central Kyiv kills a general",
+       "ko": "키이우 도심 차량 폭탄… 우크라이나 장성 사망",
+       "src": "Kyiv Independent, Meduza, The Moscow Times, UNN"
+      },
+      {
+       "tag": "USA · POLITICS",
+       "head": "Senate races the clock to avoid a shutdown",
+       "ko": "미 상원, 셧다운 막으려 시간과의 싸움",
+       "src": "NPR, NBC News, The Hill, Washington Post"
+      },
+      {
+       "tag": "JAPAN · DEFENSE",
+       "head": "Japan plans record ¥66.3 trillion for defense",
+       "ko": "일본, 5년간 방위비 사상 최대 66조 3천억 엔",
+       "src": "Reuters via Yahoo, Japan Times, Nippon.com, Seoul Economic Daily"
+      },
+      {
+       "tag": "EU · POLITICS",
+       "head": "Von der Leyen rules out a third term",
+       "ko": "폰데어라이엔, 집행위원장 3선 도전 안 해",
+       "src": "U.S. News/Reuters, EU Perspectives, Yahoo News UK"
+      }
+     ],
+     "vocab": [
+      "to be sworn in",
+      "senior",
+      "deadline",
+      "ally",
+      "to rule out"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "viernes, 11 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "COLOMBIA · SUCESOS",
+       "head": "Ataque con dron cerca del helicóptero presidencial deja dos muertos",
+       "ko": "콜롬비아, 대통령 헬기 노린 드론 공격에 2명 사망",
+       "src": "Diario Libre, El Heraldo, Pulzo, América Económica"
+      },
+      {
+       "tag": "PERÚ · POLÍTICA",
+       "head": "La censura del canciller Espá se aplaza al viernes",
+       "ko": "페루 에스파 외무장관 불신임 표결, 금요일로 연기",
+       "src": "Infobae, El Comercio, La República, Willax"
+      },
+      {
+       "tag": "CHILE · POLÍTICA",
+       "head": "Kast cambia su gabinete por tercera vez en nueve meses",
+       "ko": "칠레 카스트 대통령, 9개월 만에 세 번째 개각",
+       "src": "Infobae, Prensa Latina, VLN Radio, América Económica"
+      },
+      {
+       "tag": "ARGENTINA · ECONOMÍA",
+       "head": "FMI: «La economía argentina se ha debilitado un poco»",
+       "ko": "IMF “아르헨티나 경제, 다소 약해졌다”",
+       "src": "Cadena 3, Diario Panorama, A24, Forbes Argentina"
+      },
+      {
+       "tag": "MÉXICO · ECONOMÍA",
+       "head": "El dólar supera los 20 pesos; Sheinbaum no se preocupa",
+       "ko": "달러, 20페소 넘어서… 셰인바움 “걱정 없다”",
+       "src": "El Siglo de Torreón, El Financiero, Excélsior"
+      }
+     ],
+     "vocab": [
+      "el atentado",
+      "aplazar",
+      "el gabinete",
+      "debilitarse",
+      "superar"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-10",
    "langs": {
     "en": [
