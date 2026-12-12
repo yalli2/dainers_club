@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-12",
+ "date_ko": "2026년 12월 12일 (토)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Saturday, December 12, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "SERBIA · DISASTER",
+    "head": "Huge blasts at explosives factory kill at least 11",
+    "ko": "세르비아 폭약 공장 연쇄 폭발… 최소 11명 사망",
+    "src": "Al Jazeera, Euronews, RFE/RL, RTÉ, ABC News"
+   },
+   {
+    "tag": "USA · POLITICS",
+    "head": "Senate passes funding bill, avoids a shutdown",
+    "ko": "미 상원, 임시 예산안 통과… 셧다운 피했다",
+    "src": "CNBC, ABC News, The Hill, NBC News"
+   },
+   {
+    "tag": "THAILAND · POLITICS",
+    "head": "Thai PM Anutin survives no-confidence vote",
+    "ko": "태국 아누틴 총리, 불신임 투표 통과",
+    "src": "Al Jazeera, Bloomberg, Washington Post, SCMP"
+   },
+   {
+    "tag": "CYPRUS · DIPLOMACY",
+    "head": "UN deal opens new crossings on divided Cyprus",
+    "ko": "유엔 중재로 분단 키프로스에 새 통행로 개설 합의",
+    "src": "Euronews, Arab News, To Vima, Free Malaysia Today"
+   },
+   {
+    "tag": "G20 · ECONOMY",
+    "head": "World leaders head to Miami for the G20",
+    "ko": "세계 정상들, G20 위해 마이애미로",
+    "src": "Chicago Council on Global Affairs, The Statesman, AP"
+   }
+  ],
+  "vocab": [
+   "blast",
+   "to evacuate",
+   "to avert",
+   "allegation",
+   "summit"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "sábado, 12 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+  "stories": [
+   {
+    "tag": "COLOMBIA · SUCESOS",
+    "head": "Bombardeo contra disidencias de las FARC deja 20 muertos",
+    "ko": "콜롬비아, FARC 분파 폭격… 20명 사망",
+    "src": "El Universal, Infobae, La República, Prensa.com"
+   },
+   {
+    "tag": "PERÚ · POLÍTICA",
+    "head": "El canciller Espá se salva de la censura",
+    "ko": "페루 에스파 외무장관, 불신임 피했다",
+    "src": "Canal N, Radio Nacional, Infobae, La República"
+   },
+   {
+    "tag": "BRASIL · ECONOMÍA",
+    "head": "Brasil aprueba una reforma para recortar el gasto",
+    "ko": "브라질, 지출 줄이는 재정 개혁안 통과",
+    "src": "Agência Câmara, Senado Notícias, InfoMoney, Migalhas"
+   },
+   {
+    "tag": "EE. UU. · MIGRACIÓN",
+    "head": "EE. UU. elimina el parole de reunificación familiar",
+    "ko": "미국, 가족 재결합 임시 입국 허가 폐지",
+    "src": "Infobae, Univision, Yahoo Noticias, El Planeta"
+   },
+   {
+    "tag": "HONDURAS · CLIMA",
+    "head": "Alerta verde en Colón por lluvias e inundaciones",
+    "ko": "온두라스 콜론주, 폭우·홍수로 녹색 경보",
+    "src": "Infobae, Prensa Latina"
+   }
+  ],
+  "vocab": [
+   "el bombardeo",
+   "salvarse",
+   "recortar",
+   "el plazo",
+   "la inundación"
+  ]
+ }
+}
