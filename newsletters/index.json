@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-13.idml",
+     "newsletter_en_2026-12-13.pdf",
+     "reels_en_2026-12-13.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-13.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-13.idml",
+     "newsletter_es_2026-12-13.pdf",
+     "reels_es_2026-12-13.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-13.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-13",
+    "date_ko": "2026년 12월 13일 (일)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Sunday, December 13, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "SERBIA · DISASTER",
+       "head": "Factory blast toll rises to 13; Serbia mourns",
+       "ko": "세르비아 공장 폭발 사망자 13명으로 늘어… 국가 애도 기간 선포",
+       "src": "Al Jazeera, CBC, AP"
+      },
+      {
+       "tag": "G20 · DIPLOMACY",
+       "head": "Xi lands in Miami as G20 summit opens Monday",
+       "ko": "시진핑 마이애미 도착… G20 정상회의 월요일 개막",
+       "src": "France 24, Euronews, USA Herald"
+      },
+      {
+       "tag": "ISRAEL · POLITICS",
+       "head": "Eisenkot takes over as Israel's new PM",
+       "ko": "아이젠코트, 이스라엘 새 총리 취임",
+       "src": "Times of Israel, Al Jazeera, SCMP, Jerusalem Post"
+      },
+      {
+       "tag": "IRAN · SHIPPING",
+       "head": "Iran says two more tankers hit mines near Hormuz",
+       "ko": "이란 “유조선 2척 또 호르무즈 기뢰에 피격”",
+       "src": "Tasnim, gCaptain, IBTimes, Al Jazeera"
+      },
+      {
+       "tag": "USA · HUMAN INTEREST",
+       "head": "American, 116, is now the world's oldest person",
+       "ko": "미국의 116세 여성, 세계 최고령자 등극",
+       "src": "Guinness World Records, LongeviQuest, theGrio"
+      }
+     ],
+     "vocab": [
+      "to mourn",
+      "remotely",
+      "to be sworn in",
+      "to disrupt",
+      "title"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "domingo, 13 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 중남미 뉴스",
+     "stories": [
+      {
+       "tag": "MÉXICO · SOCIEDAD",
+       "head": "Millones de peregrinos celebran a la Virgen de Guadalupe",
+       "ko": "수백만 순례자, 과달루페 성모 축일 기념",
+       "src": "InfoVaticana, ACI Prensa, Uno TV"
+      },
+      {
+       "tag": "CHILE · ARGENTINA",
+       "head": "Nueva tensión entre Chile y Argentina en el sur",
+       "ko": "칠레·아르헨티나, 남부에서 또 갈등",
+       "src": "Emol, Pauta, El Desconcierto"
+      },
+      {
+       "tag": "PARAGUAY · CLIMA",
+       "head": "Temporal deja 11 muertos y miles sin luz",
+       "ko": "파라과이 폭풍으로 11명 사망… 수만 가구 정전",
+       "src": "Al Jazeera, El Nuevo Día, La República, Última Hora"
+      },
+      {
+       "tag": "BOLIVIA · JUSTICIA",
+       "head": "Prisión preventiva para el jefe de la Magistratura",
+       "ko": "볼리비아 사법위원회 위원장에 구속 결정",
+       "src": "Infobae, Correo del Sur"
+      },
+      {
+       "tag": "PANAMÁ · SEGURIDAD",
+       "head": "La OEA se reúne en Panamá contra el dinero del crimen",
+       "ko": "미주기구(OEA), 파나마에서 범죄 자금 차단 회의",
+       "src": "Telemetro, La Prensa, Revista E&N"
+      }
+     ],
+     "vocab": [
+      "el peregrino",
+      "negarse a",
+      "el temporal",
+      "la denuncia",
+      "frenar"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-12",
    "langs": {
     "en": [
