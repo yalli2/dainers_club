@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-15",
+ "date_ko": "2026년 12월 15일 (화)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Tuesday, December 15, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "G20 · UKRAINE",
+    "head": "Europe confronts Russia over Ukraine at the G20",
+    "ko": "G20에서 유럽, 우크라이나 문제로 러시아와 정면충돌",
+    "src": "Euronews, Al Jazeera, Kyiv Independent, Newsweek"
+   },
+   {
+    "tag": "INDIA · DISASTER",
+    "head": "Dozens of miners trapped after India mine blast",
+    "ko": "인도 탄광 폭발로 광부 수십 명 갇혀",
+    "src": "Outlook India, dpa via Bluewin, Dhaka Tribune, WION"
+   },
+   {
+    "tag": "UKRAINE · RUSSIA",
+    "head": "Russia and Ukraine back holiday ceasefires",
+    "ko": "러시아·우크라이나, 연휴 휴전에 합의",
+    "src": "Al Jazeera, Kyiv Independent, The Defense Post, Axios"
+   },
+   {
+    "tag": "AUSTRALIA · CYBER",
+    "head": "Cyberattack leaves gaps on Woolworths shelves",
+    "ko": "사이버 공격으로 울워스 매장 진열대 비어",
+    "src": "SBS News, Al Jazeera, BleepingComputer, iTWire"
+   },
+   {
+    "tag": "U.S. · INDIA",
+    "head": "U.S. hints at a trade deal with India",
+    "ko": "미국, 인도와 무역협정 가능성 시사",
+    "src": "Khaleej Times, The Quint, White House"
+   }
+  ],
+  "vocab": [
+   "truce",
+   "to deny",
+   "trapped",
+   "to breach",
+   "to double"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "martes, 15 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+  "stories": [
+   {
+    "tag": "VENEZUELA · POLÍTICA",
+    "head": "Delcy Rodríguez indulta a más de mil personas",
+    "ko": "델시 로드리게스, 1,000명 넘게 사면",
+    "src": "Proceso, El Informador, BBC Mundo, Valora Analitik"
+   },
+   {
+    "tag": "COLOMBIA · SEGURIDAD",
+    "head": "Investigan un ataque con dron en Pasto",
+    "ko": "콜롬비아, 파스토 드론 공격 수사",
+    "src": "Vanguardia, Portafolio, Cambio, Blu Radio"
+   },
+   {
+    "tag": "ESPAÑA · POLÍTICA",
+    "head": "PP y Vox negocian un gobierno de coalición",
+    "ko": "스페인 국민당·복스, 연립정부 협상",
+    "src": "Euronews, Diari de Tarragona, Nació Digital, elDiario.es"
+   },
+   {
+    "tag": "BOLIVIA · ECONOMÍA",
+    "head": "Bolivia baja el diésel tras diez días de protestas",
+    "ko": "볼리비아, 열흘 시위 끝에 경유값 인하",
+    "src": "Correo del Sur, teleSUR, Demócrata"
+   },
+   {
+    "tag": "COLOMBIA · FRONTERA",
+    "head": "Atentado en Ipiales deja seis heridos",
+    "ko": "콜롬비아 이피알레스 폭탄 공격으로 6명 부상",
+    "src": "El Comercio (Ecuador), La FM, El País (Cali)"
+   }
+  ],
+  "vocab": [
+   "el indulto",
+   "el blanco",
+   "la coalición",
+   "regir",
+   "la recompensa"
+  ]
+ }
+}
