@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-17.idml",
+     "newsletter_en_2026-12-17.pdf",
+     "reels_en_2026-12-17.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-17.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-17.idml",
+     "newsletter_es_2026-12-17.pdf",
+     "reels_es_2026-12-17.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-17.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-17",
+    "date_ko": "2026년 12월 17일 (목)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Thursday, December 17, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "PHILIPPINES · POLITICS",
+       "head": "Philippine VP Sara Duterte removed from office",
+       "ko": "필리핀 사라 두테르테 부통령, 탄핵으로 파면",
+       "src": "Reuters, Rappler, Inquirer, Philstar"
+      },
+      {
+       "tag": "SYRIA · UN",
+       "head": "Israeli shell kills UN peacekeepers in Syria",
+       "ko": "이스라엘 포탄에 시리아 주둔 유엔 평화유지군 사망",
+       "src": "Al Jazeera, JTA, Reuters, Daily Sabah"
+      },
+      {
+       "tag": "IRAN · OIL",
+       "head": "Iran says four tankers on fire in Hormuz",
+       "ko": "이란 “호르무즈에서 유조선 4척 불타”",
+       "src": "gCaptain, The Defense Post, Iran International"
+      },
+      {
+       "tag": "UN · LEADERSHIP",
+       "head": "UN still can't pick its next leader",
+       "ko": "유엔, 차기 사무총장 또 선출 실패",
+       "src": "AP via Korea Times, The National, Particle"
+      },
+      {
+       "tag": "UK · ECONOMY",
+       "head": "Bank of England holds rates in a 5–4 vote",
+       "ko": "영란은행, 5대4 표결로 금리 동결",
+       "src": "Investing.com, Particle, Financial News"
+      }
+     ],
+     "vocab": [
+      "to convict",
+      "peacekeeper",
+      "to verify",
+      "deadlock",
+      "probable"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "jueves, 17 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "COLOMBIA · DIPLOMACIA",
+       "head": "Colombia rompe relaciones con Cuba y Nicaragua",
+       "ko": "콜롬비아, 쿠바·니카라과와 단교",
+       "src": "Infobae, El Colombiano, El Español, BBC Mundo"
+      },
+      {
+       "tag": "VENEZUELA · POLÍTICA",
+       "head": "Delcy Rodríguez firma un indulto para más de 1.000 personas",
+       "ko": "델시 로드리게스, 1천여 명 사면령 서명",
+       "src": "El Nacional, Infobae, El Pitazo, Prensa Presidencial"
+      },
+      {
+       "tag": "CUBA · SOCIEDAD",
+       "head": "Cuba indultará a 709 presos por Navidad",
+       "ko": "쿠바, 성탄절 맞아 709명 사면",
+       "src": "Vatican News, El Tiempo, Milenio, ADN40"
+      },
+      {
+       "tag": "MÉXICO · BRASIL · CANADÁ",
+       "head": "México, Brasil y Canadá sellan una alianza",
+       "ko": "멕시코·브라질·캐나다, 3국 협력 동맹 결성",
+       "src": "Excélsior, La Nación, El Observador, Local 10"
+      },
+      {
+       "tag": "COSTA RICA · ONU",
+       "head": "Grynspan lidera, pero la ONU sigue sin jefe",
+       "ko": "그린스판 선두에도 유엔 수장 공백 위기",
+       "src": "AP via Korea Times, The National, Particle"
+      }
+     ],
+     "vocab": [
+      "romper",
+      "el indulto",
+      "liberar",
+      "la alianza",
+      "el mandato"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-16",
    "langs": {
     "en": [
