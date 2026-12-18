@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-19.idml",
+     "newsletter_en_2026-12-19.pdf",
+     "reels_en_2026-12-19.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-19.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-19.idml",
+     "newsletter_es_2026-12-19.pdf",
+     "reels_es_2026-12-19.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-19.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-19",
+    "date_ko": "2026년 12월 19일 (토)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Saturday, December 19, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "UN · LEADERSHIP",
+       "head": "Guterres says goodbye, 'deeply troubled'",
+       "ko": "구테흐스 유엔 사무총장 “깊이 우려하며 떠난다”",
+       "src": "Anadolu, Arab News, The National, Al Jazeera, Euronews"
+      },
+      {
+       "tag": "INDIA · DISASTER",
+       "head": "Deadly blast at Indian coal mine",
+       "ko": "인도 탄광 폭발로 대형 참사",
+       "src": "Al Jazeera, Khaleej Times, Kathmandu Post, SCMP"
+      },
+      {
+       "tag": "U.S. · VENEZUELA",
+       "head": "Judge doubts Maduro's immunity claim",
+       "ko": "미국 판사, 마두로의 ‘면책특권’ 주장에 의문",
+       "src": "ABC News, UPI, Washington Times, Venezuelanalysis"
+      },
+      {
+       "tag": "JAPAN · DEFENSE",
+       "head": "Japan plans for a possible long war",
+       "ko": "일본, ‘장기전’ 대비 계획",
+       "src": "Reuters, Foreign Policy, Stars and Stripes"
+      },
+      {
+       "tag": "UK · POLITICS",
+       "head": "Burnham wants to replace the House of Lords",
+       "ko": "버넘 영국 총리, 상원 폐지·교체 추진",
+       "src": "PoliticsHome, Holyrood, Nation.Cymru"
+      }
+     ],
+     "vocab": [
+      "troubled",
+      "trapped",
+      "immunity",
+      "ammunition",
+      "elected"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "sábado, 19 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "ARGENTINA · ECONOMÍA",
+       "head": "Argentina entra en recesión técnica",
+       "ko": "아르헨티나, ‘기술적 경기침체’ 진입",
+       "src": "INDEC vía C5N, Canal 26, El Sol, EFE"
+      },
+      {
+       "tag": "MÉXICO · CORRUPCIÓN",
+       "head": "Congelan cuentas del gobernador de Nuevo León",
+       "ko": "멕시코 누에보레온 주지사 계좌 동결",
+       "src": "Crónica, N+, Periódico Correo"
+      },
+      {
+       "tag": "VENEZUELA · JUSTICIA",
+       "head": "Jueza duda de la inmunidad de Maduro",
+       "ko": "미국 판사, 마두로 면책특권에 의문",
+       "src": "EFE, ABC News, UPI, El Diario"
+      },
+      {
+       "tag": "COLOMBIA · SEGURIDAD",
+       "head": "Colombia extraditará a acusados de atentado",
+       "ko": "콜롬비아, 대통령 암살 시도 용의자 미국 송환",
+       "src": "La Prensa, Noticias RCN, Asuntos Legales, Boston Globe"
+      },
+      {
+       "tag": "ONU · COSTA RICA",
+       "head": "La ONU cierra el año sin nuevo jefe",
+       "ko": "유엔, 새 수장 없이 한 해 마무리",
+       "src": "Al Jazeera, Euronews, Latin Times, EFE"
+      }
+     ],
+     "vocab": [
+      "la recesión",
+      "congelar",
+      "la inmunidad",
+      "extraditar",
+      "interino"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-17",
    "langs": {
     "en": [
