@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-20.idml",
+     "newsletter_en_2026-12-20.pdf",
+     "reels_en_2026-12-20.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-20.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-20.idml",
+     "newsletter_es_2026-12-20.pdf",
+     "reels_es_2026-12-20.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-20.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-20",
+    "date_ko": "2026년 12월 20일 (일)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Sunday, December 20, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "U.S. · POLITICS",
+       "head": "Congress overrides Trump's Epstein veto",
+       "ko": "미국 의회, 트럼프의 ‘엡스타인 파일’ 거부권 무력화",
+       "src": "ITV, CNN via KEYT, The National, SCMP, KTAR"
+      },
+      {
+       "tag": "MIDDLE EAST · SHIPPING",
+       "head": "Iran hits eight oil tankers in a day",
+       "ko": "이란, 하루에 유조선 8척 공격",
+       "src": "Reuters via Arab News, Al-Monitor, gCaptain, Baird Maritime"
+      },
+      {
+       "tag": "EU · UKRAINE",
+       "head": "Hungary lifts its veto on Ukraine's EU talks",
+       "ko": "헝가리, 우크라이나 EU 가입 협상 거부권 철회",
+       "src": "Euronews, Daily News Hungary, NOS"
+      },
+      {
+       "tag": "PERU · DISASTER",
+       "head": "Landslide buries homes in the Andes",
+       "ko": "페루 안데스 산사태로 주택 매몰",
+       "src": "Al Jazeera, Jamaica Observer, Watchers, The Print"
+      },
+      {
+       "tag": "U.S. · HEALTH",
+       "head": "U.S. measles deaths reach 17 this year",
+       "ko": "미국 홍역 사망자 올해 17명",
+       "src": "HollywoodLife, Star-Advertiser, Sahara Reporters, CBS News"
+      }
+     ],
+     "vocab": [
+      "override",
+      "tanker",
+      "referendum",
+      "missing",
+      "outbreak"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "domingo, 20 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "COLOMBIA · ECONOMÍA",
+       "head": "Colombia cierra un acuerdo comercial con EE. UU.",
+       "ko": "콜롬비아, 미국과 무역협정 타결",
+       "src": "24horas, Portafolio, La Silla Vacía, Telemundo"
+      },
+      {
+       "tag": "PERÚ · TRAGEDIA",
+       "head": "Avalancha de lodo deja 13 muertos en los Andes",
+       "ko": "페루 안데스 진흙 사태로 13명 사망",
+       "src": "Al Jazeera, crhoy, Teleamazonas, Watchers"
+      },
+      {
+       "tag": "ECUADOR · CLIMA",
+       "head": "El Niño ya deja 63 muertos en Ecuador",
+       "ko": "에콰도르, 엘니뇨로 63명 사망",
+       "src": "Extra, Primicias, Vistazo, El Comercio"
+      },
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Cuba y EE. UU. cierran el año en su peor momento",
+       "ko": "쿠바·미국 관계, 최악의 상태로 한 해 마무리",
+       "src": "EFE, El Heraldo, NTN24, Perfil"
+      },
+      {
+       "tag": "MÉXICO · SOCIEDAD",
+       "head": "Sheinbaum promete más tierras al pueblo yaqui",
+       "ko": "셰인바움, 야키족에 토지 추가 반환 약속",
+       "src": "UnoTV, El Universal"
+      }
+     ],
+     "vocab": [
+      "el arancel",
+      "sepultar",
+      "afectado",
+      "el diálogo",
+      "devolver"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-19",
    "langs": {
     "en": [
