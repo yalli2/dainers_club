@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-21",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-21.idml",
+     "newsletter_en_2026-12-21.pdf",
+     "reels_en_2026-12-21.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-21.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-21.idml",
+     "newsletter_es_2026-12-21.pdf",
+     "reels_es_2026-12-21.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-21.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-21",
+    "date_ko": "2026년 12월 21일 (월)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Monday, December 21, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Zelensky asks for a longer holiday truce",
+       "ko": "젤렌스키, 더 긴 연말 휴전 요청",
+       "src": "AP via ADN, Kyiv Independent, Meduza, Al Jazeera, SCMP"
+      },
+      {
+       "tag": "ITALY · MIGRATION",
+       "head": "19 migrants die meters from Lampedusa",
+       "ko": "람페두사 코앞에서 이주민 19명 숨져",
+       "src": "AP via WPRI, CBS News, Al Jazeera"
+      },
+      {
+       "tag": "UNITED NATIONS",
+       "head": "Guterres says goodbye: 'a decade of extremes'",
+       "ko": "구테흐스 유엔 사무총장 고별 회견: ‘극단의 10년’",
+       "src": "NPR, Business Today, News in America, China Daily HK"
+      },
+      {
+       "tag": "TECH · LAW",
+       "head": "Google pays $1 billion over AI and children",
+       "ko": "구글, 어린이 AI 문제로 10억 달러 합의",
+       "src": "Al Jazeera, Fox Business, GovTech, The 74"
+      },
+      {
+       "tag": "GAZA · WEATHER",
+       "head": "Winter storms hit Gaza's tent camps",
+       "ko": "겨울 폭풍, 가자지구 천막촌 강타",
+       "src": "Vatican News, Al Jazeera, Al-Monitor, Al Quds"
+      }
+     ],
+     "vocab": [
+      "ceasefire",
+      "shipwreck",
+      "turbulent",
+      "consent",
+      "shelter"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "lunes, 21 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Díaz-Canel: Cuba sería «un infierno» para un invasor",
+       "ko": "디아스카넬 “침략자에게 쿠바는 지옥이 될 것”",
+       "src": "EFE vía Infobae, El Financiero, Noticias SIN"
+      },
+      {
+       "tag": "VENEZUELA · JUSTICIA",
+       "head": "La CPI ordena arrestar a dos militares venezolanos",
+       "ko": "국제형사재판소, 베네수엘라 군 간부 2명 체포영장",
+       "src": "Euronews, HRW, El Diario, BBC Mundo vía La Prensa"
+      },
+      {
+       "tag": "ECUADOR · CLIMA",
+       "head": "Las lluvias de El Niño ya dejan 75 muertos",
+       "ko": "에콰도르 엘니뇨 비, 사망자 75명으로 늘어",
+       "src": "Prensa Latina, Extra, Teleamazonas"
+      },
+      {
+       "tag": "ARGENTINA · HISTORIA",
+       "head": "25 años de la crisis de 2001",
+       "ko": "아르헨티나 2001년 경제위기 25주년",
+       "src": "Perfil, Ámbito, C5N, Página/12"
+      },
+      {
+       "tag": "COLOMBIA · SEGURIDAD",
+       "head": "La «mano dura» de De la Espriella y la violencia",
+       "ko": "콜롬비아 데 라 에스프리에야의 ‘강경책’과 폭력",
+       "src": "CNN en Español vía KEYT, Infobae, Bloomberg Línea, EFE"
+      }
+     ],
+     "vocab": [
+      "advertir",
+      "el indulto",
+      "la inundación",
+      "la renuncia",
+      "recrudecer"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-20",
    "langs": {
     "en": [
