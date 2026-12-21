@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-22",
+ "date_ko": "2026년 12월 22일 (화)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Tuesday, December 22, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "DR CONGO · HEALTH",
+    "head": "WHO chief calls for an 'Ebola truce' in Congo",
+    "ko": "WHO 사무총장, 콩고에 ‘에볼라 휴전’ 촉구",
+    "src": "Al Jazeera, Anadolu Agency, ABC News, Daily Sabah"
+   },
+   {
+    "tag": "LEBANON",
+    "head": "Weeks of Hezbollah protests shake Beirut",
+    "ko": "헤즈볼라 지지자들의 시위, 몇 주째 베이루트 흔들어",
+    "src": "Al Jazeera, Al-Monitor, Times of Israel, Ahram Online"
+   },
+   {
+    "tag": "SOUTH AMERICA · CLIMATE",
+    "head": "El Niño rains kill dozens across South America",
+    "ko": "엘니뇨 폭우, 남미 곳곳에서 수십 명 숨져",
+    "src": "AFP via UnoTV, EFE, Al Jazeera, teleSUR, Prensa Latina"
+   },
+   {
+    "tag": "UKRAINE · RUSSIA",
+    "head": "Holiday truces start soon. Will they hold?",
+    "ko": "곧 시작되는 연말 휴전, 지켜질까?",
+    "src": "Al Jazeera, The Defense Post, Kyiv Independent, IBTimes"
+   },
+   {
+    "tag": "CHILE · ENVIRONMENT",
+    "head": "Mine waste pollutes the river that feeds Santiago",
+    "ko": "광산 폐기물, 산티아고 식수원 강을 오염시켜",
+    "src": "Cooperativa, Emol, Reporte Minero, El Sol"
+   }
+  ],
+  "vocab": [
+   "outbreak",
+   "to block",
+   "mudslide",
+   "prisoner exchange",
+   "precaution"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "martes, 22 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+  "stories": [
+   {
+    "tag": "ECUADOR · PARAGUAY",
+    "head": "El Niño ya deja 85 muertos en Ecuador",
+    "ko": "엘니뇨, 에콰도르에서 벌써 85명 숨져",
+    "src": "Prensa Latina, teleSUR, El Desconcierto, Perfil"
+   },
+   {
+    "tag": "PERÚ · TRAGEDIA",
+    "head": "Avalancha de lodo en Huancavelica: 21 muertos",
+    "ko": "페루 우앙카벨리카 진흙 사태, 21명 숨져",
+    "src": "AFP vía UnoTV, EFE vía El Salvador, Al Jazeera, Primicias"
+   },
+   {
+    "tag": "MÉXICO · SOCIEDAD",
+    "head": "Los zapatistas acompañan a las madres buscadoras",
+    "ko": "사파티스타, 실종자 어머니들과 함께하다",
+    "src": "Crónica, Grupo Animal, El Salto, Por Esto"
+   },
+   {
+    "tag": "CHILE · MEDIO AMBIENTE",
+    "head": "Una mina contamina el río Mapocho",
+    "ko": "광산이 마포초강을 오염시키다",
+    "src": "Cooperativa, Emol, Reporte Minero, Diario Constitucional"
+   },
+   {
+    "tag": "COLOMBIA · JUSTICIA",
+    "head": "Extraditarán a los acusados del atentado contra De la Espriella",
+    "ko": "데 라 에스프리에야 암살 미수범, 미국으로 송환",
+    "src": "Yahoo Noticias, EFE, Infobae"
+   }
+  ],
+  "vocab": [
+   "el albergue",
+   "desaparecido",
+   "exigir",
+   "contaminar",
+   "extraditar"
+  ]
+ }
+}
