@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-23",
+ "date_ko": "2026년 12월 23일 (수)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Wednesday, December 23, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "IRAQ · IRAN · U.S.",
+    "head": "Drone strike in Iraq kills four; Iran blames the U.S.",
+    "ko": "이라크 드론 공격으로 4명 사망, 이란은 미국을 지목",
+    "src": "Al Jazeera, AP via Washington Post, Democracy Now, Daily Sabah"
+   },
+   {
+    "tag": "CHINA · U.S. · TECH",
+    "head": "China warns the U.S. over a new AI chip bill",
+    "ko": "중국, 미국의 새 AI 반도체 법안에 경고",
+    "src": "AP via WSLS, Forbes, Quartz, Engadget"
+   },
+   {
+    "tag": "UNITED NATIONS",
+    "head": "A woman may lead the UN for the first time",
+    "ko": "유엔, 사상 첫 여성 수장 나올까",
+    "src": "UN News, Al Jazeera, Arab News, Times of Israel"
+   },
+   {
+    "tag": "UKRAINE · RUSSIA",
+    "head": "Ukraine strikes the Kerch Bridge again",
+    "ko": "우크라이나, 케르치 대교를 다시 공격",
+    "src": "AP via Seattle Times, Kyiv Independent, Meduza, Ukrinform"
+   },
+   {
+    "tag": "U.S. · WEATHER",
+    "head": "Surprise snow hits Seattle before Christmas",
+    "ko": "성탄절 앞둔 시애틀에 깜짝 폭설",
+    "src": "AP, Seattle Times, KING 5, NBC News"
+   }
+  ],
+  "vocab": [
+   "to blame",
+   "bill",
+   "caretaker",
+   "to resume",
+   "power outage"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "miércoles, 23 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+  "stories": [
+   {
+    "tag": "ARGENTINA · JUSTICIA",
+    "head": "Condenan a seis personas por la muerte de Maradona",
+    "ko": "마라도나 사망 사건, 피고인 6명 유죄",
+    "src": "La Nación, Infobae, El Cronista, Diario de Cuyo"
+   },
+   {
+    "tag": "ESPAÑA · SOCIEDAD",
+    "head": "El Gordo de Navidad es el 11.076",
+    "ko": "스페인 성탄절 복권 1등 ‘엘 고르도’는 11.076번",
+    "src": "elDiario.es, Vozpópuli, El Nacional, El Comercio"
+   },
+   {
+    "tag": "COLOMBIA · ECONOMÍA",
+    "head": "El Congreso aprueba la ley fiscal de De la Espriella",
+    "ko": "콜롬비아 의회, 데 라 에스프리에야의 재정법 통과",
+    "src": "Infobae, EFE, Vanguardia, La República"
+   },
+   {
+    "tag": "PERÚ · BOLIVIA",
+    "head": "Suben a 25 los muertos en Huancavelica",
+    "ko": "우앙카벨리카 산사태 사망자 25명으로 늘어",
+    "src": "RPP, Diario Correo, AP vía Local 10, Infobae"
+   },
+   {
+    "tag": "AMÉRICA LATINA · ECONOMÍA",
+    "head": "La CEPAL: la región crece solo un 1,9 % en 2026",
+    "ko": "CEPAL “중남미, 2026년 1.9% 성장에 그쳐”",
+    "src": "CEPAL, El Independiente, Últimas Noticias"
+   }
+  ],
+  "vocab": [
+   "condenar",
+   "el premio",
+   "el impuesto",
+   "la frontera",
+   "el crecimiento"
+  ]
+ }
+}
