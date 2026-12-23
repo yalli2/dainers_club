@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-24.idml",
+     "newsletter_en_2026-12-24.pdf",
+     "reels_en_2026-12-24.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-24.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-24.idml",
+     "newsletter_es_2026-12-24.pdf",
+     "reels_es_2026-12-24.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-24.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-24",
+    "date_ko": "2026년 12월 24일 (목)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Thursday, December 24, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Russia attacks Ukraine hours before a truce",
+       "ko": "러시아, 휴전 몇 시간 앞두고 우크라이나 공습",
+       "src": "AP via KSAT, NBC News, ABC News, Kyiv Independent"
+      },
+      {
+       "tag": "ISRAEL · SYRIA · U.S.",
+       "head": "Israel agrees to a dialogue on Syria",
+       "ko": "이스라엘, 시리아 문제 대화에 동의",
+       "src": "U.S. News, Al Jazeera, Axios, Ynet"
+      },
+      {
+       "tag": "SPACE · TECH",
+       "head": "SpaceX catches both parts of Starship",
+       "ko": "스페이스X, 스타십 두 부분을 모두 회수",
+       "src": "Spaceflight Now, ABC News, Texas Public Radio, The Next Web"
+      },
+      {
+       "tag": "CINEMA · OBITUARY",
+       "head": "Hollywood legend Clint Eastwood dies at 96",
+       "ko": "할리우드 전설 클린트 이스트우드, 96세로 별세",
+       "src": "NPR, CBS News, Variety, Al Jazeera"
+      },
+      {
+       "tag": "PAKISTAN · AFGHANISTAN",
+       "head": "Pakistani airstrikes hit eastern Afghanistan",
+       "ko": "파키스탄, 아프가니스탄 동부 공습",
+       "src": "AP via Idaho State Journal, Amu TV, Khaama Press, Telangana Today"
+      }
+     ],
+     "vocab": [
+      "ceasefire",
+      "border",
+      "to recover",
+      "tribute",
+      "civilian"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "jueves, 24 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "ESPAÑA · POLÍTICA",
+       "head": "Álvarez de Toledo, nueva presidenta del Congreso",
+       "ko": "스페인 하원 새 의장에 알바레스 데 톨레도",
+       "src": "Infobae, Diari Més, Atlántico, El Diario Cantabria"
+      },
+      {
+       "tag": "PERÚ · TRAGEDIA",
+       "head": "Un alud arrastra autobuses y deja 34 muertos en Puno",
+       "ko": "페루 푸노에서 산사태가 버스 덮쳐 34명 사망",
+       "src": "Infobae, Andina, El Peruano, RPP"
+      },
+      {
+       "tag": "PARAGUAY · CLIMA",
+       "head": "Paraguay declara la catástrofe climática",
+       "ko": "파라과이, 전국에 기후 재난 선포",
+       "src": "1000 Noticias, Extra, Independiente, Noticias SIN"
+      },
+      {
+       "tag": "ARGENTINA · ECONOMÍA",
+       "head": "El Senado no trata el acuerdo comercial con EE. UU.",
+       "ko": "아르헨티나 상원, 미국과의 무역협정 심의 무산",
+       "src": "La Nación, Infobae, Dólar Hoy, Hoy Día"
+      },
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Demócratas quieren frenar una acción militar en Cuba",
+       "ko": "미 민주당, 쿠바 군사행동 막겠다",
+       "src": "OnCubaNews, Periódico Cubano, Diario de Yucatán, BBC vía Yahoo"
+      }
+     ],
+     "vocab": [
+      "apoyar",
+      "arrastrar",
+      "la inundación",
+      "el acuerdo",
+      "frenar"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-23",
    "langs": {
     "en": [
