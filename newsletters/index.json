@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-25.idml",
+     "newsletter_en_2026-12-25.pdf",
+     "reels_en_2026-12-25.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-25.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-25.idml",
+     "newsletter_es_2026-12-25.pdf",
+     "reels_es_2026-12-25.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-25.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-25",
+    "date_ko": "2026년 12월 25일 (금)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Friday, December 25, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Christmas truce begins, but both sides complain",
+       "ko": "성탄절 휴전 시작, 양측은 서로 위반 주장",
+       "src": "Al Jazeera, ABC News, Scripps News, LBC"
+      },
+      {
+       "tag": "U.S. · CHINA · TRADE",
+       "head": "U.S. and China extend their trade truce",
+       "ko": "미국과 중국, 무역 휴전 6개월 연장",
+       "src": "NPR, ABC News, Fox Business, Washington Times"
+      },
+      {
+       "tag": "UNITED NATIONS",
+       "head": "Catherine Pollard is the first woman to lead the UN",
+       "ko": "캐서린 폴러드, 유엔을 이끄는 첫 여성",
+       "src": "UN News, UNRIC, NBC News, China Daily"
+      },
+      {
+       "tag": "PAKISTAN",
+       "head": "Bomber kills at least 27 at a funeral",
+       "ko": "파키스탄 장례식에서 자살 폭탄 테러, 최소 27명 사망",
+       "src": "AP via NPR, ABC News, AFP via The Daily Star, Kuwait Times"
+      },
+      {
+       "tag": "BETHLEHEM · CHRISTMAS",
+       "head": "Thousands celebrate Christmas in Bethlehem",
+       "ko": "베들레헴에 수천 명 모여 성탄절 축하",
+       "src": "AP via KSAT, U.S. News, The Korea Herald, Euronews"
+      }
+     ],
+     "vocab": [
+      "to extend",
+      "tariff",
+      "to appoint",
+      "to deny",
+      "to gather"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "viernes, 25 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Trump estudia opciones contra el Gobierno cubano",
+       "ko": "트럼프, 쿠바 정부 겨냥한 선택지 검토",
+       "src": "CiberCuba, Directorio Cubano, teleSUR, i24NEWS"
+      },
+      {
+       "tag": "CHILE · MEDIO AMBIENTE",
+       "head": "Chile cierra la mina que contaminó el río Mapocho",
+       "ko": "칠레, 마포초강 오염시킨 광산 폐쇄",
+       "src": "AFP vía Yahoo Noticias, EFE vía Diario Panorama, El Comercio, RFI vía Acento"
+      },
+      {
+       "tag": "ARGENTINA · ENERGÍA",
+       "head": "Un apagón deja sin luz el norte de Argentina",
+       "ko": "아르헨티나 북부 대규모 정전",
+       "src": "Perfil, Ámbito, Misiones Online, Noticias Argentinas"
+      },
+      {
+       "tag": "VENEZUELA · SOCIEDAD",
+       "head": "La Guaira: Navidad seis meses después del terremoto",
+       "ko": "라과이라, 지진 6개월 뒤 맞은 성탄절",
+       "src": "France 24, BBC Mundo vía AlbertoNews, El Espectador, Curadas"
+      },
+      {
+       "tag": "ESPAÑA · POLÍTICA",
+       "head": "El Rey recibirá a los partidos el 28 y 29 de diciembre",
+       "ko": "스페인 국왕, 28~29일 각 정당 대표 면담",
+       "src": "elDiario.es, El Español, Libertad Digital, Demócrata"
+      }
+     ],
+     "vocab": [
+      "la cautela",
+      "el cierre",
+      "el apagón",
+      "los escombros",
+      "a favor"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-24",
    "langs": {
     "en": [
