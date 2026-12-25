@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-26.idml",
+     "newsletter_en_2026-12-26.pdf",
+     "reels_en_2026-12-26.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-26.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-26.idml",
+     "newsletter_es_2026-12-26.pdf",
+     "reels_es_2026-12-26.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-26.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-26",
+    "date_ko": "2026년 12월 26일 (토)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Saturday, December 26, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "FINLAND · RUSSIA · NATO",
+       "head": "Finland says it shot down a Russian missile",
+       "ko": "핀란드 “러시아 미사일을 격추했다”",
+       "src": "Al Jazeera, CBS News, The Hill, Kyiv Post"
+      },
+      {
+       "tag": "DR CONGO · FLOODS",
+       "head": "Floods kill at least 115 people in Kinshasa",
+       "ko": "킨샤사 홍수로 최소 115명 사망",
+       "src": "France 24, CBC, ABC News (Australia), allAfrica"
+      },
+      {
+       "tag": "U.S. · CHINA · TECH",
+       "head": "Trump says he will sign the AI chip bill",
+       "ko": "트럼프, AI 칩 법안에 서명하겠다고 밝혀",
+       "src": "Al Jazeera, NBC News, PBS News, The Japan Times"
+      },
+      {
+       "tag": "FRANCE · ELECTION",
+       "head": "France moves its presidential election forward",
+       "ko": "프랑스, 대통령 선거 일정을 앞당기다",
+       "src": "LCP, CNews, Ouest-France, inkl"
+      },
+      {
+       "tag": "VATICAN · CHRISTMAS",
+       "head": "Pope Leo calls Christmas a 'wake-up call'",
+       "ko": "교황 레오 14세 “성탄절은 우리를 깨우는 신호”",
+       "src": "Vatican News, AP via NPR, France 24, America Magazine"
+      }
+     ],
+     "vocab": [
+      "to shoot down",
+      "deliberate",
+      "missing",
+      "to smuggle",
+      "wake-up call"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "sábado, 26 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Trump decidirá sobre Cuba en dos semanas",
+       "ko": "트럼프 “쿠바 문제, 2주 안에 결정”",
+       "src": "La Nación, El Tiempo, EFE vía Infobae, OnCubaNews"
+      },
+      {
+       "tag": "BOLIVIA · RESCATE",
+       "head": "Rescatan con vida a 26 mineros en Bolivia",
+       "ko": "볼리비아 광부 26명, 살아서 구조",
+       "src": "France 24, Los Tiempos, Unitel, Red Uno"
+      },
+      {
+       "tag": "COLOMBIA · ECONOMÍA",
+       "head": "El salario mínimo sube un 10,1 % en Colombia",
+       "ko": "콜롬비아 최저임금 10.1% 인상",
+       "src": "El Tiempo, El Colombiano, Bloomberg Línea, Semana"
+      },
+      {
+       "tag": "ARGENTINA · ENERGÍA",
+       "head": "Vaca Muerta cierra un año de récords",
+       "ko": "바카무에르타, 기록의 한 해를 마치다",
+       "src": "EFE vía Infobae, El Deber, Bloomberg Línea, El Liberal"
+      },
+      {
+       "tag": "ESPAÑA · SOCIEDAD",
+       "head": "El Rey pide convivencia en su mensaje de Navidad",
+       "ko": "스페인 국왕, 성탄 메시지에서 공존 호소",
+       "src": "El Debate, EFE vía Infobae, La Región, Moncloa.com"
+      }
+     ],
+     "vocab": [
+      "reforzar",
+      "atrapado",
+      "el aumento",
+      "el petróleo",
+      "la convivencia"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-25",
    "langs": {
     "en": [
