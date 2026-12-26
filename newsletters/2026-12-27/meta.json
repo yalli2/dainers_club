@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-27",
+ "date_ko": "2026년 12월 27일 (일)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Sunday, December 27, 2026",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "UKRAINE · RUSSIA",
+    "head": "Russia hits Kyiv after the Christmas truce ends",
+    "ko": "러시아, 성탄절 휴전 끝나자 키이우 공격",
+    "src": "Al Jazeera, CBS News, Kyiv Independent, U.S. News"
+   },
+   {
+    "tag": "DR CONGO · HEALTH",
+    "head": "Ebola deaths in Congo pass 7,000",
+    "ko": "콩고 에볼라 사망자 7,000명 넘어",
+    "src": "France 24, NBC News, Arab News, The Canberra Times"
+   },
+   {
+    "tag": "CHAD · SECURITY",
+    "head": "Boko Haram attack kills 56 soldiers in Chad",
+    "ko": "차드에서 보코하람 공격, 군인 56명 사망",
+    "src": "Al Jazeera, France 24, NPR, ABC News"
+   },
+   {
+    "tag": "BANGLADESH · INDIA",
+    "head": "Sheikh Hasina plans to return to Bangladesh",
+    "ko": "셰이크 하시나, 방글라데시로 귀국 계획",
+    "src": "AP via KTSM, Arab News, Khaleej Times, Business Standard"
+   },
+   {
+    "tag": "NETHERLANDS · TECH",
+    "head": "Dutch court stops sales of Meta's smart glasses",
+    "ko": "네덜란드 법원, 메타 스마트 안경 판매 중단 명령",
+    "src": "CNBC, Al Jazeera, PBS News, Engadget"
+   }
+  ],
+  "vocab": [
+   "truce",
+   "approved",
+   "to condemn",
+   "exile",
+   "to appeal"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "domingo, 27 de diciembre de 2026",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+  "stories": [
+   {
+    "tag": "CUBA · EE. UU.",
+    "head": "Un buque de guerra de EE. UU. navega cerca de Cuba",
+    "ko": "미국 군함, 쿠바 가까이 항해",
+    "src": "Telemundo, Euronews, Infobae, The Objective"
+   },
+   {
+    "tag": "ECUADOR · EL NIÑO",
+    "head": "Las lluvias de Navidad dejan 17 muertos en Ecuador",
+    "ko": "에콰도르, 성탄절 폭우로 17명 사망",
+    "src": "El Tiempo, Euronews, El Mercurio, El Diario"
+   },
+   {
+    "tag": "BRASIL · SUCESOS",
+    "head": "Mueren 14 personas en una residencia de ancianos",
+    "ko": "브라질 요양원 화재로 14명 사망",
+    "src": "Agência Brasil, NSC Total, Infobae, El Deber"
+   },
+   {
+    "tag": "AMÉRICA LATINA · ECONOMÍA",
+    "head": "Récord de remesas, pero el dinero compra menos",
+    "ko": "해외 송금액 사상 최대, 하지만 구매력은 줄어",
+    "src": "Swissinfo, Bloomberg Línea, Proceso Digital, Noticias SIN"
+   },
+   {
+    "tag": "ESPAÑA · CLIMA",
+    "head": "Barcelona bate su récord de calor en diciembre",
+    "ko": "바르셀로나, 12월 최고 기온 기록 경신",
+    "src": "Europa Press vía Última Hora, ElNacional.cat, Metrópoli Abierta, Catalunya Press"
+   }
+  ],
+  "vocab": [
+   "la amenaza",
+   "el daño",
+   "el incendio",
+   "la remesa",
+   "batir un récord"
+  ]
+ }
+}
