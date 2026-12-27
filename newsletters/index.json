@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-28.idml",
+     "newsletter_en_2026-12-28.pdf",
+     "reels_en_2026-12-28.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-28.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-28.idml",
+     "newsletter_es_2026-12-28.pdf",
+     "reels_es_2026-12-28.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-28.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-28",
+    "date_ko": "2026년 12월 28일 (월)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Monday, December 28, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "LEBANON · ISRAEL",
+       "head": "Israel strikes Lebanon after killing a Hezbollah commander",
+       "ko": "이스라엘, 헤즈볼라 지휘관 사살 뒤 레바논 공습",
+       "src": "Al Jazeera, CNBC, France 24, MTV Lebanon"
+      },
+      {
+       "tag": "NIGERIA · SOCIETY",
+       "head": "Two Christmas crowd crushes kill 39 in Nigeria",
+       "ko": "나이지리아 성탄절 압사 사고 두 건, 39명 사망",
+       "src": "Al Jazeera, PBS News, ABC News, Arab News"
+      },
+      {
+       "tag": "SERBIA · ELECTION",
+       "head": "Serbians vote for a new president",
+       "ko": "세르비아, 새 대통령 뽑는 투표 실시",
+       "src": "ABC News, Al Jazeera, Dhaka Tribune, SRN News"
+      },
+      {
+       "tag": "AUSTRALIA · WEATHER",
+       "head": "Australia prepares for a cyclone and fires",
+       "ko": "호주, 사이클론과 산불에 동시에 대비",
+       "src": "ABC News Australia, U.S. News, The Canberra Times, Bureau of Meteorology"
+      },
+      {
+       "tag": "SPACE · SCIENCE",
+       "head": "Curiosity sets a new record on Mars",
+       "ko": "큐리오시티, 화성에서 새 기록 달성",
+       "src": "Phys.org, Curiosmos, Mars Progress, Daily Galaxy"
+      }
+     ],
+     "vocab": [
+      "ceasefire",
+      "to investigate",
+      "turnout",
+      "forecaster",
+      "surface"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "lunes, 28 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "EE. UU. envía unos 20 aviones cisterna a Florida",
+       "ko": "미국, 플로리다에 공중급유기 약 20대 보내",
+       "src": "EFE vía Vanguardia, Telemundo 51, Libertad Digital, Semana"
+      },
+      {
+       "tag": "ESPAÑA · POLÍTICA",
+       "head": "El Rey empieza las reuniones para elegir presidente",
+       "ko": "스페인 국왕, 총리 선출 위한 면담 시작",
+       "src": "EFE vía Infobae, Diario de Pontevedra, Qué!, Moncloa"
+      },
+      {
+       "tag": "BOLIVIA · CLIMA",
+       "head": "Trece muertos durante una ola de calor en Bolivia",
+       "ko": "볼리비아 폭염 속 13명 사망",
+       "src": "La Razón, ABI, BioBioChile, T13"
+      },
+      {
+       "tag": "MÉXICO · ECONOMÍA",
+       "head": "México trabajará menos horas desde enero",
+       "ko": "멕시코, 1월부터 근무 시간 줄어",
+       "src": "Expansión, El Informador, La Jornada, Excélsior"
+      },
+      {
+       "tag": "ESPAÑA · TRADICIONES",
+       "head": "Ibi celebra los Inocentes con harina y huevos",
+       "ko": "이비 마을, 밀가루와 달걀로 ‘순진한 이들의 날’ 축제",
+       "src": "Ayuntamiento de Ibi, elDiario.es, Demócrata, Diario de Alicante"
+      }
+     ],
+     "vocab": [
+      "rendirse",
+      "el acuerdo",
+      "la ola de calor",
+      "poco a poco",
+      "la broma"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-27",
    "langs": {
     "en": [
