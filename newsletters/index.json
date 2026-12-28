@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-29.idml",
+     "newsletter_en_2026-12-29.pdf",
+     "reels_en_2026-12-29.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-29.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-29.idml",
+     "newsletter_es_2026-12-29.pdf",
+     "reels_es_2026-12-29.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-29.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-29",
+    "date_ko": "2026년 12월 29일 (화)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Tuesday, December 29, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "CUBA · U.S.",
+       "head": "The U.S. strikes Havana, and Cuba cuts ties",
+       "ko": "미국, 아바나 공습… 쿠바는 단교 선언",
+       "src": "NBC News, CNBC, Al Jazeera, France 24, OnCubaNews"
+      },
+      {
+       "tag": "SERBIA · ELECTION",
+       "head": "Professor Saicic wins Serbia's presidency",
+       "ko": "사이치치 교수, 세르비아 대통령 당선",
+       "src": "AP via The Washington Times, Euronews, Cyprus Mail"
+      },
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Russian attacks kill four before a new truce",
+       "ko": "새 휴전 앞두고 러시아 공격으로 4명 사망",
+       "src": "AP via ABC News, Euronews, ITV News"
+      },
+      {
+       "tag": "KOREA · MARKETS",
+       "head": "Korean stocks fall 2% over a U.S. chip bill",
+       "ko": "미국 반도체 법안 우려에 코스피 2% 하락",
+       "src": "The Korea Times, Korea JoongAng Daily, CNBC, Nikkei Asia"
+      },
+      {
+       "tag": "ENVIRONMENT · GOOD NEWS",
+       "head": "A giant bridge just for animals",
+       "ko": "오직 동물만을 위한 거대한 다리",
+       "src": "Euronews, CBS Los Angeles, ABC News, LAist"
+      }
+     ],
+     "vocab": [
+      "truce",
+      "to take part",
+      "blackout",
+      "investor",
+      "wildlife"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "martes, 29 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Cuba rompe relaciones con EE. UU. tras un ataque",
+       "ko": "쿠바, 공습 뒤 미국과 외교 관계 단절",
+       "src": "OnCubaNews, El Universo, El Tiempo, EFE vía Yahoo Noticias"
+      },
+      {
+       "tag": "AMÉRICA LATINA · POLÍTICA",
+       "head": "América Latina, dividida por el ataque a Cuba",
+       "ko": "쿠바 공습에 갈라진 중남미",
+       "src": "La Nación, Diario Libre, El Imparcial, Buenos Aires Herald"
+      },
+      {
+       "tag": "ARGENTINA · CLIMA",
+       "head": "Miles de evacuados por las inundaciones",
+       "ko": "아르헨티나 홍수로 수천 명 대피",
+       "src": "Río Negro, BAE Negocios, El Esquiú, Infobae"
+      },
+      {
+       "tag": "ESPAÑA · ECONOMÍA",
+       "head": "España espera 101 millones de turistas en 2026",
+       "ko": "스페인, 2026년 관광객 1억 100만 명 전망",
+       "src": "EFE vía Infobae, The Objective, Mallorcadiario"
+      },
+      {
+       "tag": "ESPAÑA · TRADICIONES",
+       "head": "Madrid ensaya las uvas de Nochevieja",
+       "ko": "마드리드, 새해맞이 포도 먹기 예행연습",
+       "src": "El Debate, Madrid24horas, Vida de Madrid, Qué!"
+      }
+     ],
+     "vocab": [
+      "apoyar",
+      "el puente",
+      "la inundación",
+      "gastar",
+      "ensayar"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-28",
    "langs": {
     "en": [
