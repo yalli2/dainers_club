@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "langs": {
+    "en": [
+     "indesign_en_2026-12-31.idml",
+     "newsletter_en_2026-12-31.pdf",
+     "reels_en_2026-12-31.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2026-12-31.mp4"
+    ],
+    "es": [
+     "indesign_es_2026-12-31.idml",
+     "newsletter_es_2026-12-31.pdf",
+     "reels_es_2026-12-31.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2026-12-31.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2026-12-31",
+    "date_ko": "2026년 12월 31일 (목)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Thursday, December 31, 2026",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Heavy attacks come just before a New Year truce",
+       "ko": "새해 휴전 직전에 쏟아진 대규모 공격",
+       "src": "France 24, Al Jazeera, TVP World, ABC News"
+      },
+      {
+       "tag": "TAIWAN · U.S.",
+       "head": "Taiwan pushes back against Trump's words",
+       "ko": "대만, 트럼프 발언에 반박",
+       "src": "AP via PBS News, KCRA, The Washington Times, HuffPost UK"
+      },
+      {
+       "tag": "TECH · SECURITY",
+       "head": "Google says a hacker copied Gemini AI code",
+       "ko": "구글 “해커가 제미나이 AI 코드 복사”",
+       "src": "Alphabet Form 8-K (SEC), CNBC, Gizmodo"
+      },
+      {
+       "tag": "NIGERIA · ELECTION",
+       "head": "Violence grows before Nigeria's election",
+       "ko": "나이지리아, 선거 앞두고 폭력 증가",
+       "src": "The Guardian Nigeria, Leadership, Vanguard"
+      },
+      {
+       "tag": "WORLD · NEW YEAR",
+       "head": "The world gets ready to welcome 2027",
+       "ko": "2027년 맞을 준비를 하는 세계",
+       "src": "ABC7 New York, timeanddate.com, Tempo, Colombia One"
+      }
+     ],
+     "vocab": [
+      "truce",
+      "to swap",
+      "remark",
+      "access",
+      "to welcome"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "jueves, 31 de diciembre de 2026",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "AMÉRICA · CUBA",
+       "head": "Trump y sus aliados firman un texto sobre Cuba",
+       "ko": "트럼프와 동맹국들, 쿠바 관련 선언문에 서명",
+       "src": "Diario Libre, El Tiempo, Semana, Swissinfo/EFE"
+      },
+      {
+       "tag": "MÉXICO · SEGURIDAD",
+       "head": "México envía más militares a Mazatlán",
+       "ko": "멕시코, 마사틀란에 군 병력 추가 파견",
+       "src": "Infobae, Reforma, El Universal, Línea Directa"
+      },
+      {
+       "tag": "ESPAÑA · ECONOMÍA",
+       "head": "La inflación baja al 3,5 % en España",
+       "ko": "스페인 물가 상승률 3.5%로 하락",
+       "src": "INE, Diario Crítico, Consumidor Global, Rankia"
+      },
+      {
+       "tag": "PERÚ · SALUD",
+       "head": "El dengue llena los hospitales de Perú",
+       "ko": "뎅기열로 가득 찬 페루 병원들",
+       "src": "La República, Infobae, El Búho, ATV"
+      },
+      {
+       "tag": "CULTURA · AÑO NUEVO",
+       "head": "Uvas, maletas y ropa amarilla para el 2027",
+       "ko": "포도, 여행 가방, 노란 옷으로 맞는 2027년",
+       "src": "24 Horas Chile, Extra, El Correo Gallego, elDiario.es"
+      }
+     ],
+     "vocab": [
+      "protestar",
+      "el refuerzo",
+      "la inflación",
+      "la enfermedad",
+      "el deseo"
+     ]
+    }
+   }
+  },
+  {
    "date": "2026-12-30",
    "langs": {
     "en": [
