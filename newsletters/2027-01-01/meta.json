@@ -1,0 +1,96 @@
+{
+ "date": "2027-01-01",
+ "date_ko": "2027년 1월 1일 (금)",
+ "en": {
+  "title": "DAILY DAINERS CLUB",
+  "sub": "Global news for English learners",
+  "date": "Friday, January 1, 2027",
+  "title_ko": "데일리 다이너스 클럽",
+  "sub_ko": "영어 학습자를 위한 세계 뉴스",
+  "stories": [
+   {
+    "tag": "INDIA · KASHMIR",
+    "head": "Avalanche buries a mountain village in Kashmir",
+    "ko": "카슈미르 산골 마을을 덮친 눈사태",
+    "src": "CNN, CBS News, UPI, RTÉ, Vartha Bharati"
+   },
+   {
+    "tag": "U.S. · CHINA · CARS",
+    "head": "The U.S. bans Chinese cars for 15 years",
+    "ko": "미국, 중국산 자동차 15년간 금지",
+    "src": "CNN, ABC News, ABC Australia, The Washington Post"
+   },
+   {
+    "tag": "UKRAINE · RUSSIA",
+    "head": "New Year truce starts, but both sides complain",
+    "ko": "새해 휴전 시작, 그러나 서로 비난",
+    "src": "Reuters via U.S. News, The Moscow Times, RTÉ, LBC"
+   },
+   {
+    "tag": "U.S. · WEATHER",
+    "head": "Storm postpones California's famous Rose Parade",
+    "ko": "폭풍으로 연기된 캘리포니아 로즈 퍼레이드",
+    "src": "ABC News, FOX Weather, KTLA, TODAY, AP"
+   },
+   {
+    "tag": "WORLD · NEW YEAR",
+    "head": "Sydney welcomes 2027 with giant fireworks",
+    "ko": "대형 불꽃놀이로 2027년을 맞은 시드니",
+    "src": "Gulf News, Port News (AAP), Al Jazeera, Newscord"
+   }
+  ],
+  "vocab": [
+   "avalanche",
+   "to ban",
+   "to accuse",
+   "to postpone",
+   "to celebrate"
+  ]
+ },
+ "es": {
+  "title": "DIARIO DE DAINERS CLUB",
+  "sub": "Noticias del mundo hispano para estudiantes de español",
+  "date": "viernes, 1 de enero de 2027",
+  "title_ko": "디아리오 데 다이너스 클럽",
+  "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+  "stories": [
+   {
+    "tag": "ESPAÑA · POLÍTICA",
+    "head": "Feijóo ya tiene fecha para su investidura",
+    "ko": "페이호오 총리 인준 투표 날짜 확정",
+    "src": "Diario de Avisos, elDiario.es, infoLibre, Estrella Digital"
+   },
+   {
+    "tag": "CUBA · EE. UU.",
+    "head": "Miles de estadounidenses están varados en Cuba",
+    "ko": "쿠바에 발이 묶인 미국인 수천 명",
+    "src": "CNN en Español, Univision, El Nuevo Día, CiberCuba"
+   },
+   {
+    "tag": "ARGENTINA · CLIMA",
+    "head": "Al menos 37 muertos por el calor en Argentina",
+    "ko": "아르헨티나 폭염으로 최소 37명 사망",
+    "src": "EFE vía Swissinfo, Infobae, Página/12, Euronews"
+   },
+   {
+    "tag": "PERÚ · SUCESOS",
+    "head": "La policía halla droga en seis toneladas de ají",
+    "ko": "페루 경찰, 고추 소스 6톤에서 마약 발견",
+    "src": "24 Horas Chile, Demócrata, Canal 9 Chile"
+   },
+   {
+    "tag": "MÉXICO · ECONOMÍA",
+    "head": "El salario mínimo sube un 10,5 % en México",
+    "ko": "멕시코 최저임금 10.5% 인상",
+    "src": "Conasami, STPS (Gobierno de México), Bloomberg Línea"
+   }
+  ],
+  "vocab": [
+   "el pacto",
+   "varado",
+   "el ventilador",
+   "escondido",
+   "el salario"
+  ]
+ }
+}
