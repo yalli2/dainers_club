@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "langs": {
+    "en": [
+     "indesign_en_2027-01-02.idml",
+     "newsletter_en_2027-01-02.pdf",
+     "reels_en_2027-01-02.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2027-01-02.mp4"
+    ],
+    "es": [
+     "indesign_es_2027-01-02.idml",
+     "newsletter_es_2027-01-02.pdf",
+     "reels_es_2027-01-02.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2027-01-02.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2027-01-02",
+    "date_ko": "2027년 1월 2일 (토)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Saturday, January 2, 2027",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "IRAN · U.S. · OIL",
+       "head": "Iran says it is 'ready for war' as oil prices jump",
+       "ko": "이란 “전쟁 준비됐다”, 유가 급등",
+       "src": "CBC, ABC News Australia, CNBC, CNN, Dawn"
+      },
+      {
+       "tag": "U.S. · CANADA · TRADE",
+       "head": "Trump raises tariffs on Canadian cars to 35%",
+       "ko": "트럼프, 캐나다산 자동차 관세 35%로 인상",
+       "src": "CNBC, CNN, CBC, PBS, CBS News"
+      },
+      {
+       "tag": "TURKEY · ACCIDENT",
+       "head": "New Year tour bus crash kills 23 in Turkey",
+       "ko": "튀르키예 새해 관광버스 사고로 23명 사망",
+       "src": "GMA News (AFP), ABC News, NBC News, Taipei Times"
+      },
+      {
+       "tag": "WORLD · UNITED NATIONS",
+       "head": "The UN starts 2027 with a temporary leader",
+       "ko": "임시 수장으로 2027년을 시작한 유엔",
+       "src": "UN News, CFR, Bluewin, TASS"
+      },
+      {
+       "tag": "BRAZIL · NEW YEAR",
+       "head": "2.6 million people party on Rio's famous beach",
+       "ko": "리우의 유명한 해변에 모인 260만 명",
+       "src": "Agenda do Poder, Surgiu, Arts & Voices, UkrMedia"
+      }
+     ],
+     "vocab": [
+      "imminent",
+      "tariff",
+      "icy",
+      "temporary",
+      "to agree on"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "sábado, 2 de enero de 2027",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Díaz-Canel ofrece a EE. UU. un diálogo respetuoso",
+       "ko": "디아스카넬, 미국에 ‘존중하는 대화’ 제안",
+       "src": "La Gaceta, Infobae, El Tiempo, Noticias Caracol"
+      },
+      {
+       "tag": "COLOMBIA · SUCESOS",
+       "head": "Dos civiles mueren en un atentado en Colombia",
+       "ko": "콜롬비아 폭탄 공격으로 민간인 2명 사망",
+       "src": "El Colombiano, Infobae, CRHoy, El Nuevo Día (Colombia)"
+      },
+      {
+       "tag": "CHILE · ECONOMÍA",
+       "head": "Un arancel de EE. UU. golpea el cobre de Chile",
+       "ko": "미국 관세에 타격받는 칠레 구리",
+       "src": "CNN Chile, Ex-Ante, Swissinfo (EFE), El Mostrador"
+      },
+      {
+       "tag": "ESPAÑA · SOCIEDAD",
+       "head": "España ya se jubila a los 67 años",
+       "ko": "스페인, 이제 은퇴 연령은 67세",
+       "src": "Última Hora, Infobae España, 65ymás, CLM24"
+      },
+      {
+       "tag": "ESPAÑA · AÑO NUEVO",
+       "head": "Vera y Aitana, las primeras bebés de 2027",
+       "ko": "2027년 스페인의 첫 아기, 베라와 아이타나",
+       "src": "Infobae (EFE), Demócrata, Madrid Actual, Telecinco"
+      }
+     ],
+     "vocab": [
+      "negar",
+      "la madrugada",
+      "el arancel",
+      "jubilarse",
+      "nacer"
+     ]
+    }
+   }
+  },
+  {
    "date": "2027-01-01",
    "langs": {
     "en": [
