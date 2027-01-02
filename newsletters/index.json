@@ -1,6 +1,139 @@
 {
  "days": [
   {
+   "date": "2027-01-03",
+   "langs": {
+    "en": [
+     "indesign_en_2027-01-03.idml",
+     "newsletter_en_2027-01-03.pdf",
+     "reels_en_2027-01-03.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_en_2027-01-03.mp4"
+    ],
+    "es": [
+     "indesign_es_2027-01-03.idml",
+     "newsletter_es_2027-01-03.pdf",
+     "reels_es_2027-01-03.mp4",
+     "slide_01.png",
+     "slide_02.png",
+     "slide_03.png",
+     "slide_04.png",
+     "slide_05.png",
+     "slide_06.png",
+     "slide_07.png",
+     "slide_08.png",
+     "slide_09.png",
+     "slide_10.png",
+     "video_es_2027-01-03.mp4"
+    ]
+   },
+   "meta": {
+    "date": "2027-01-03",
+    "date_ko": "2027년 1월 3일 (일)",
+    "en": {
+     "title": "DAILY DAINERS CLUB",
+     "sub": "Global news for English learners",
+     "date": "Sunday, January 3, 2027",
+     "title_ko": "데일리 다이너스 클럽",
+     "sub_ko": "영어 학습자를 위한 세계 뉴스",
+     "stories": [
+      {
+       "tag": "IRAN · U.S. · ISRAEL",
+       "head": "The U.S. and Israel launch huge new strikes on Iran",
+       "ko": "미국·이스라엘, 이란에 대규모 추가 공습",
+       "src": "NBC News, CNN, Al Jazeera, Dhaka Tribune, Times of Israel"
+      },
+      {
+       "tag": "UKRAINE · RUSSIA",
+       "head": "Russia attacks Ukraine hours after the truce ends",
+       "ko": "휴전 끝나고 몇 시간 만에 러시아, 우크라이나 공격",
+       "src": "Ukrainska Pravda, LB.ua, Euromaidan Press, NBC News"
+      },
+      {
+       "tag": "U.S. · POLITICS",
+       "head": "Democrats take control of the U.S. Congress",
+       "ko": "민주당, 미국 의회 주도권 확보",
+       "src": "Congress Countdown, The Harlem Times, Nacionale, Times Union"
+      },
+      {
+       "tag": "SWITZERLAND · MEMORIAL",
+       "head": "Switzerland remembers the victims of a New Year fire",
+       "ko": "스위스, 새해 화재 희생자 추모",
+       "src": "Swissinfo, France 24, PlanetSKI, AOL"
+      },
+      {
+       "tag": "MUSIC · RECORD",
+       "head": "Bing Crosby is No. 1 again after 69 years",
+       "ko": "빙 크로스비, 69년 만에 다시 1위",
+       "src": "Billboard, The Hollywood Reporter, Consequence, Grazia"
+      }
+     ],
+     "vocab": [
+      "to launch",
+      "seat",
+      "victim",
+      "justice",
+      "chart"
+     ]
+    },
+    "es": {
+     "title": "DIARIO DE DAINERS CLUB",
+     "sub": "Noticias del mundo hispano para estudiantes de español",
+     "date": "domingo, 3 de enero de 2027",
+     "title_ko": "디아리오 데 다이너스 클럽",
+     "sub_ko": "스페인어 학습자를 위한 스페인어권 뉴스",
+     "stories": [
+      {
+       "tag": "VENEZUELA · POLÍTICA",
+       "head": "Machado convoca una marcha para pedir elecciones",
+       "ko": "마차도, 선거를 요구하는 행진 소집",
+       "src": "Infobae, CNN en Español, La Tercera, El Tiempo"
+      },
+      {
+       "tag": "ESPAÑA · ECONOMÍA",
+       "head": "La guerra en Irán puede encarecer la gasolina",
+       "ko": "이란 전쟁으로 휘발윳값 오를 수도",
+       "src": "Infobae España, Demócrata, El Folio, Motor.es"
+      },
+      {
+       "tag": "BOLIVIA · SUCESOS",
+       "head": "Diez muertos al caer el vehículo de un grupo de cumbia",
+       "ko": "쿰비아 그룹 차량 추락으로 10명 사망",
+       "src": "Infobae (EFE), Red Uno, Perú 21, Informador"
+      },
+      {
+       "tag": "CUBA · EE. UU.",
+       "head": "Cuba reconoce que fabricaba drones en La Habana",
+       "ko": "쿠바, 아바나에서 드론 제조 인정",
+       "src": "La Nación, COPE, El Imparcial, Semana"
+      },
+      {
+       "tag": "ESPAÑA · TRADICIONES",
+       "head": "Los Reyes Magos llegan a Madrid este martes",
+       "ko": "이번 화요일, 마드리드에 오는 동방박사",
+       "src": "Diario de Madrid, elDiario.es, El Debate"
+      }
+     ],
+     "vocab": [
+      "convocar",
+      "encarecer",
+      "el barranco",
+      "reconocer",
+      "la cabalgata"
+     ]
+    }
+   }
+  },
+  {
    "date": "2027-01-02",
    "langs": {
     "en": [
